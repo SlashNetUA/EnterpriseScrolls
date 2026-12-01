@@ -18,20 +18,37 @@ title: "Joe Blade"
 **ID:** joe-blade-zx
 
 
+**Жанри:** Аркада, Пригодницька, Лабіринт
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_joe-blade-zx_01.png" width="24%">
 <img src="screens/scrn_joe-blade-zx_02.png" width="24%">
 <img src="screens/scrn_joe-blade-zx_03.png" width="24%">
 <img src="screens/scrn_joe-blade-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=joe-blade" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Joe Blade</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Joeblade.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/joe-blade/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2620/ZX-Spectrum/Joe_Blade)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Joe_Blade.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/joe_blade.rar)
 
 

@@ -18,21 +18,37 @@ title: "Martianoids"
 **ID:** martianoids-zx
 
 
+**Жанри:** Аркада, Екшн, Лабіринт
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_martianoids-zx_01.png" width="24%">
 <img src="screens/scrn_martianoids-zx_02.png" width="24%">
 <img src="screens/scrn_martianoids-zx_03.png" width="24%">
 <img src="screens/scrn_martianoids-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=martianoids" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Martianoids</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/martianoids/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9374/ZX-Spectrum/Martianoids)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Martianoids.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/martianoids.rar)
 
 

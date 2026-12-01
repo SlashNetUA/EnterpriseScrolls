@@ -21,20 +21,38 @@ title: "Delfox"
 **ID:** delfox-zx
 
 
+**Жанри:** Шутем-ап
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_delfox-zx_01.png" width="24%">
 <img src="screens/scrn_delfox-zx_02.png" width="24%">
 <img src="screens/scrn_delfox-zx_03.png" width="24%">
 <img src="screens/scrn_delfox-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=katakis" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Delfox</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
+- **Автор:** Ricardo Puerto, Raul Lopez
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Delfox.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/katakis/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/1334/ZX-Spectrum/Delfox)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Katakis.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/katakis.rar)
 
 

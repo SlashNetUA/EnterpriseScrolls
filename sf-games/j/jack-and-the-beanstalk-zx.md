@@ -18,18 +18,35 @@ title: "Jack and the Beanstalk"
 **ID:** jack-and-the-beanstalk-zx
 
 
+**Жанри:** Аркада
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_jack-and-the-beanstalk-zx_01.png" width="24%">
 <img src="screens/scrn_jack-and-the-beanstalk-zx_02.png" width="24%">
 <img src="screens/scrn_jack-and-the-beanstalk-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=jack-and-the-beanstalk" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jack and the Beanstalk</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1984
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/jack-and-the-beanstalk/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2562/ZX-Spectrum/Jack_and_the_Beanstalk)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Jack_and_the_Beanstalk.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/jack_and_the_beanstalk.rar)
 
 

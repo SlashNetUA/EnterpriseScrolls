@@ -33,6 +33,10 @@ title: "Kondi Krush!"
 <img src="screens/scrn_kondi-krush-tvc_03.png" width="24%">
 <img src="screens/scrn_kondi-krush-tvc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=kondi-krush-ported-edition" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Kondi Krush!</a>
+
 
 ## Опис
 
@@ -50,15 +54,17 @@ title: "Kondi Krush!"
 - **Додаткові теги:** 16-color mode
 ### Розробка
 - **Рік випуску:** 2022
-- **Автор:** Kis Róbert
+- **Автор:** Róbert Kis
 - **Компанія:** AnyStone
 
 
 ## Посилання
 - [Домашня сторінка](https://anystone.games/?lang=en&platform=Enterprise+128#en/game-kondikrush-ep)
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Ep_Games/Leiras/Kondi_Krush.htm)
-- [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Kondi_Krush.rar)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/kondi-krush-ported-edition/)
 - [Завантажити](https://downloads.anystone.games/kondikrush-enterprise-com)
+- [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Kondi_Krush.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/kondi_krush.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/765) *(Telegram-канал Vibrant Waves)*
 
 

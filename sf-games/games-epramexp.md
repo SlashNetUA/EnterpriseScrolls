@@ -49,6 +49,10 @@
 - △ [North & South](n/north-and-south-cpc.md)
 - △ [Nothing](n/nothing-zx.md)
 
+# P
+
+- △ [Pinball Fantasies](p/pinball-fantasies-pc.md)
+
 # R
 
 - △ [RoboCop 3](r/robocop3-zx.md)

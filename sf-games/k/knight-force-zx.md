@@ -18,18 +18,34 @@ title: "Knight Force"
 **ID:** knight-force-zx
 
 
+**Жанри:** Драка, Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_knight-force-zx_01.png" width="24%">
 <img src="screens/scrn_knight-force-zx_02.png" width="24%">
 <img src="screens/scrn_knight-force-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=knight-force" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Knight Force</a>
+
 
 ## Основна інформація
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/knight-force/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2718/ZX-Spectrum/Knight_Force)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Knight_Force.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/knight_force.rar)
 
 

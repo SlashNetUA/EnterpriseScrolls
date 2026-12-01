@@ -30,6 +30,11 @@ title: "Mole Mole"
 <img src="screens/scrn_mole-mole_03.png" width="24%">
 <img src="screens/scrn_mole-mole_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mole-mole&v=molemole-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mole Mole (ENG)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=mole-mole&v=molemoua-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mole Mole (UKR)</a>
+
 
 ## Опис
 
@@ -52,7 +57,9 @@ title: "Mole Mole"
 
 ## Посилання
 - [Домашня сторінка](https://adamatomic.itch.io/mole-mole)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mole-mole/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/games/molemole/)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/molemole.zip)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/927) *(Telegram-канал Vibrant Waves)*
 
 

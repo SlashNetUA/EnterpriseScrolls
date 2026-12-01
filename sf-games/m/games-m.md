@@ -39,7 +39,7 @@
 - 𝔹 [Marie Celeste](marie-celeste-bas.md)
 - 🅩 [Marie Waits](marie-waits-zcode.md)
 - △ [Mario Bros](mario-bros-zx.md)
-- 𝔹 [﻿The Market](market-bas.md)
+- 𝔹 [The Market](market-bas.md)
 - 🅩 [Mars, 2049 AD](mars2049ad-zcode.md)
 - 𝔹 [Marsall](marsall-bas.md)
 - △ [Marsport](marsport-zx.md)

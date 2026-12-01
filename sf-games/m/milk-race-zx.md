@@ -18,19 +18,36 @@ title: "Milk Race"
 **ID:** milk-race-zx
 
 
+**Жанри:** Перегони
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_milk-race-zx_01.png" width="24%">
 <img src="screens/scrn_milk-race-zx_02.png" width="24%">
 <img src="screens/scrn_milk-race-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=milk-race" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Milk Race</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Milk_Race.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/milk-race/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3201/ZX-Spectrum/Milk_Race)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Milk_Race.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/milk_race.rar)
 
 

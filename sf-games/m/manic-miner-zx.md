@@ -18,20 +18,38 @@ title: "Manic Miner"
 **ID:** manic-miner-zx
 
 
+**Жанри:** Аркада, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_manic-miner-zx_01.png" width="24%">
 <img src="screens/scrn_manic-miner-zx_02.png" width="24%">
 <img src="screens/scrn_manic-miner-zx_03.png" width="24%">
 <img src="screens/scrn_manic-miner-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=manic-miner" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Manic Miner</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1983
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Manic_Miner_1_2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/manic-miner/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3012/ZX-Spectrum/Manic_Miner)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Manic_Miner.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/manic_miner.rar)
 
 

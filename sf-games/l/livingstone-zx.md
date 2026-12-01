@@ -21,19 +21,37 @@ title: "Livingstone, I Presume?"
 **ID:** livingstone-zx
 
 
+**Жанри:** Аркада, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_livingstone-zx_01.png" width="24%">
 <img src="screens/scrn_livingstone-zx_02.png" width="24%">
 <img src="screens/scrn_livingstone-zx_03.png" width="24%">
 <img src="screens/scrn_livingstone-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=livingstone-supongo" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Livingstone, I Presume?</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/livingstone-supongo/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2902/ZX-Spectrum/Livingstone_Supongo)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Livingstone.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/livingstone.rar)
 
 

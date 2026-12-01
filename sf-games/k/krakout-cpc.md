@@ -18,21 +18,39 @@ title: "Krakout"
 **ID:** krakout-cpc
 
 
+**Жанри:** Аркада, Арканоідо-подібна
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_krakout-cpc_01.png" width="24%">
 <img src="screens/scrn_krakout-cpc_02.png" width="24%">
 <img src="screens/scrn_krakout-cpc_03.png" width="24%">
 <img src="screens/scrn_krakout-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=krakout&v=cpc-krak15-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Krakout (BIAS 15)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=krakout&v=cpc-krak31-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Krakout (BIAS 31)</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Геймплей
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Krakout_CPC.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/krakout/#krakout-amstrad-cpc)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=1268)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Krakout_CPC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/krakout_cpc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/475) *(Telegram-канал Vibrant Waves)*
 
 

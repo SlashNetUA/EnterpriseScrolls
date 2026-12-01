@@ -30,6 +30,10 @@ title: "MAZY 2"
 <img src="screens/scrn_mazy2_03.png" width="24%">
 <img src="screens/scrn_mazy2_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mazy-2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">MAZY 2</a>
+
 
 ## Опис
 
@@ -53,7 +57,9 @@ title: "MAZY 2"
 
 ## Посилання
 - [Домашня сторінка](http://inufuto.web.fc2.com/8bit/mazy2/#ep64)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mazy-2/)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Mazy_2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mazy_2.rar)
 - [Завантажити](http://inufuto.web.fc2.com/8bit/ep64/mazy2_rom.zip)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mazy_2.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/923) *(Telegram-канал Vibrant Waves)*

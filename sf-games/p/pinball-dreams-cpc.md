@@ -61,6 +61,12 @@ title: "Pinball Dreams"
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1237) *(Telegram-канал Vibrant Waves)*
 
 
+## Відео
+
+<iframe src="https://www.youtube.com/embed/o7IbG7RzudA"  
+style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
+
+
 ## [Керування](../controllers.md)
 
 **Головне меню:**  

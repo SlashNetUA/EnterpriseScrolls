@@ -18,22 +18,41 @@ title: "Jack the Nipper II: In Coconut Capers"
 **ID:** jack-the-nipper2-zx
 
 
+**Жанри:** Аркада, Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_jack-the-nipper2-zx_01.png" width="24%">
 <img src="screens/scrn_jack-the-nipper2-zx_02.png" width="24%">
 <img src="screens/scrn_jack-the-nipper2-zx_03.png" width="24%">
 <img src="screens/scrn_jack-the-nipper2-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=jack-the-nipper-2&v=v1" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jack the Nipper II: In Coconut Capers (v1)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=jack-the-nipper-2&v=trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jack the Nipper II: In Coconut Capers (v2 TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=jack-the-nipper-2&v=v2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jack the Nipper II: In Coconut Capers (v2)</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
 ### Геймплей
 - **Керування:** Internal Joy, External Joy 1, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Jack_the_Nipper_2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/jack-the-nipper-2/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2566/ZX-Spectrum/Jack_the_Nipper_II_In_Coconut_Capers)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Jack_the_Nipper_2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/jack_the_nipper_2.rar)
 
 

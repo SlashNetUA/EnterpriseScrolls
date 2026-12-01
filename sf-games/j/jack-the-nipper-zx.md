@@ -18,22 +18,41 @@ title: "Jack the Nipper"
 **ID:** jack-the-nipper-zx
 
 
+**Жанри:** Аркада, Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_jack-the-nipper-zx_01.png" width="24%">
 <img src="screens/scrn_jack-the-nipper-zx_02.png" width="24%">
 <img src="screens/scrn_jack-the-nipper-zx_03.png" width="24%">
 <img src="screens/scrn_jack-the-nipper-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=jack-the-nipper&v=hun" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jack the Nipper (HUN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=jack-the-nipper&v=jack-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jack the Nipper (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=jack-the-nipper&v=jack-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jack the Nipper</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська, Угорська
 - **Оригінальна платформа:** ZX Spectrum
 ### Геймплей
 - **Керування:** Internal Joy, External Joy 1, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Jack_the_Nipper.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/jack-the-nipper/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2564/ZX-Spectrum/Jack_the_Nipper)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Jack_the_Nipper.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/jack_the_nipper.rar)
 
 

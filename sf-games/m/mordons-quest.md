@@ -18,24 +18,41 @@ title: "Mordon's Quest"
 **ID:** mordons-quest
 
 
+**Жанри:** Текстова пригода
+
+## Примітка
+
+Official release
+
 ## Скріншоти
 <img src="screens/scrn_mordons-quest_01.png" width="24%">
 <img src="screens/scrn_mordons-quest_02.png" width="24%">
 <img src="screens/scrn_mordons-quest_03.png" width="24%">
 <img src="screens/scrn_mordons-quest_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mordons-quest" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mordon's Quest</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
 ### Геймплей
 - **Керування:** Keyboard
+- **Кількість гравців:** 1 player
 - **Додаткові теги:** Text40 mode
+### Розробка
+- **Рік випуску:** 1985
+- **Автор:** John Jones-Steele, Peter Moreland, Peter Donne
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mordons-quest/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id,364/Mordon's+Quest.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mordons_Quest.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mordons_quest.rar)
 
 

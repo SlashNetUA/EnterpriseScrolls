@@ -18,19 +18,36 @@ title: "The Light Corridor"
 **ID:** light-corridor-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_light-corridor-zx_01.png" width="24%">
 <img src="screens/scrn_light-corridor-zx_02.png" width="24%">
 <img src="screens/scrn_light-corridor-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=the-light-corridor" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">The Light Corridor</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Light_Corridor.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/the-light-corridor/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2875/ZX-Spectrum/The_Light_Corridor)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Light_Corridor.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/light_corridor.rar)
 
 

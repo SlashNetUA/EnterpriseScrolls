@@ -21,21 +21,38 @@ title: "Kenguru"
 **ID:** kenguru
 
 
+**Жанри:** Аркада, Pengo-like
+
+
 ## Скріншоти
 <img src="screens/scrn_kenguru_01.png" width="24%">
 <img src="screens/scrn_kenguru_02.png" width="24%">
 <img src="screens/scrn_kenguru_03.png" width="24%">
 <img src="screens/scrn_kenguru_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=kenguru&v=kenguru-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Kenguru (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=kenguru&v=kenguru-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Kenguru</a>
+
 
 ## Основна інформація
+- **Мови:** Угорська
+- **Оригінальна платформа:** Videoton TVC
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+### Геймплей
+- **Додаткові теги:** 4-color mode
+### Розробка
+- **Рік випуску:** 1986
+- **Компанія:** Videoton
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Kenguru.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/kenguru/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Kenguru.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/kenguru.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/471) *(Telegram-канал Vibrant Waves)*
 
 

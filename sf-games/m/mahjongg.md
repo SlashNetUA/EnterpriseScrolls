@@ -18,16 +18,39 @@ title: "Mahjongg"
 **ID:** mahjongg
 
 
+**Жанри:** Настільна гра
+
+## Примітка
+
+Homebrew
+
 ## Скріншоти
 <img src="screens/scrn_mahjongg_01.png" width="24%">
 <img src="screens/scrn_mahjongg_02.png" width="24%">
 <img src="screens/scrn_mahjongg_03.png" width="24%">
 <img src="screens/scrn_mahjongg_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mahjongg&v=devil-demo-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mahjongg (Demo)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=mahjongg&v=devil-mahjongg-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mahjongg (Game)</a>
+
+
+## Основна інформація
+- **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
+### Геймплей
+- **Додаткові теги:** 4-color mode
+### Розробка
+- **Рік випуску:** 1990
+- **Автор:** DevilSoft, Jovi
+
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Mahjongg.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mahjongg/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mahjongg.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mahjongg.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/530) *(Telegram-канал Vibrant Waves)*
 
 

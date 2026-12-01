@@ -18,17 +18,35 @@ title: "Juggernaut"
 **ID:** juggernaut-zx
 
 
+**Жанри:** Симулятор
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_juggernaut-zx_01.png" width="24%">
 <img src="screens/scrn_juggernaut-zx_02.png" width="24%">
 <img src="screens/scrn_juggernaut-zx_03.png" width="24%">
+<img src="screens/scrn_juggernaut-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=juggernaut" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Juggernaut</a>
 
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1985
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/juggernaut/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2650/ZX-Spectrum/Juggernaut)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/juggernaut.zip)
 
 

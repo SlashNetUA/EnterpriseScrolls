@@ -18,19 +18,37 @@ title: "Monty on the Run"
 **ID:** monty-on-the-run-zx
 
 
+**Жанри:** Аркада, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_monty-on-the-run-zx_01.png" width="24%">
 <img src="screens/scrn_monty-on-the-run-zx_02.png" width="24%">
 <img src="screens/scrn_monty-on-the-run-zx_03.png" width="24%">
 <img src="screens/scrn_monty-on-the-run-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=monty-on-the-run&v=monty-on-the-run" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Monty on the Run</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1985
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/monty-on-the-run/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3258/ZX-Spectrum/Monty_on_the_Run)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Monty_on_the_Run.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/monty_on_the_run.rar)
 
 

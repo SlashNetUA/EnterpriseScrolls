@@ -21,20 +21,37 @@ title: "Megaphoenix"
 **ID:** mega-phoenix-zx
 
 
+**Жанри:** Екшн, Скролшутер, Space Invaders-подібна
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_mega-phoenix-zx_01.png" width="24%">
 <img src="screens/scrn_mega-phoenix-zx_02.png" width="24%">
 <img src="screens/scrn_mega-phoenix-zx_03.png" width="24%">
 <img src="screens/scrn_mega-phoenix-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mega-phoenix" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Megaphoenix</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1991
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Mega_Phoenix.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mega-phoenix/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3117/ZX-Spectrum/Megaphoenix)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mega_Phoenix.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mega_phoenix.rar)
 
 

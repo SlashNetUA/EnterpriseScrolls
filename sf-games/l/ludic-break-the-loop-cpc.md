@@ -31,6 +31,10 @@ Official port
 <img src="screens/scrn_ludic-break-the-loop-cpc_03.png" width="24%">
 <img src="screens/scrn_ludic-break-the-loop-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=ludic" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Ludic: Break The Loop</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
@@ -48,8 +52,11 @@ Official port
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/ludic/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/games/amstrad-cpc-port-ludic-break-the-loop/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com//index.php?page=detail&num=17052)
+- [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Ludic.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/ludic.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/935) *(Telegram-канал Vibrant Waves)*
 
 

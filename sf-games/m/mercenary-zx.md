@@ -22,20 +22,39 @@ title: "Mercenary"
 **ID:** mercenary-zx
 
 
+**Жанри:** Пригодницька, від першої особи
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_mercenary-zx_01.png" width="24%">
 <img src="screens/scrn_mercenary-zx_02.png" width="24%">
 <img src="screens/scrn_mercenary-zx_03.png" width="24%">
 <img src="screens/scrn_mercenary-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mercenary&v=attus" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mercenary (Attus)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=mercenary" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mercenary</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Mercenary.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mercenary/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3126/ZX-Spectrum/Mercenary)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mercenary.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mercenary.rar)
 
 

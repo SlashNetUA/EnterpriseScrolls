@@ -18,19 +18,37 @@ title: "Masters of the Universe: The Movie"
 **ID:** masters-of-the-universe-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_masters-of-the-universe-zx_01.png" width="24%">
 <img src="screens/scrn_masters-of-the-universe-zx_02.png" width="24%">
 <img src="screens/scrn_masters-of-the-universe-zx_03.png" width="24%">
 <img src="screens/scrn_masters-of-the-universe-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=masters-of-the-universe" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Masters of the Universe: The Movie</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
+- [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Masters_of_the_Universe.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/masters-of-the-universe/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3066/ZX-Spectrum/Masters_of_the_Universe-The_Movie)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Masters_of_the_Universe.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/masters_of_the_universe.rar)
 
 

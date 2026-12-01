@@ -21,21 +21,43 @@ title: "Mansion"
 **ID:** mansion-adv1-bas
 
 
+**Жанри:** Текстова пригода
+
+## Примітка
+
+Recreated game (original release is missing!)
+
 ## Скріншоти
 <img src="screens/scrn_mansion-adv1-bas_01.png" width="24%">
 <img src="screens/scrn_mansion-adv1-bas_02.png" width="24%">
 <img src="screens/scrn_mansion-adv1-bas_03.png" width="24%">
 <img src="screens/scrn_mansion-adv1-bas_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mansion-adventure-1" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mansion</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
+### Загальні системні вимоги
+- **Програмні:** IS-Basic
 ### Геймплей
 - **Керування:** Keyboard
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Text40 mode
+### Розробка
+- **Рік випуску:** 1985
+- **Автор:** László Kiss (Lacika)
+- **Компанія:** Microdeal
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Mansion_Adventure.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mansion-adventure-1/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id,1400/Mansion+Adventure.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mansion_Adventure_1.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mansion_adventure_1.rar)
 
 

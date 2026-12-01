@@ -18,19 +18,36 @@ title: "Monte Carlo Casino"
 **ID:** monte-carlo-casino-zx
 
 
+**Жанри:** Гемблінг
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_monte-carlo-casino-zx_01.png" width="24%">
 <img src="screens/scrn_monte-carlo-casino-zx_02.png" width="24%">
 <img src="screens/scrn_monte-carlo-casino-zx_03.png" width="24%">
 <img src="screens/scrn_monte-carlo-casino-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=monte-carlo-casino" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Monte Carlo Casino</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/monte-carlo-casino/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9379/ZX-Spectrum/Monte_Carlo_Casino)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Monte_Carlo_Casino.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/monte_carlo_casino.rar)
 
 

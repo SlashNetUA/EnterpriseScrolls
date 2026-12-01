@@ -33,6 +33,10 @@ Official Release
 <img src="screens/scrn_king-of-the-castle_03.png" width="24%">
 <img src="screens/scrn_king-of-the-castle_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=king-of-the-castle" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">King of the Castle</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
@@ -45,12 +49,15 @@ Official Release
 - **Додаткові теги:** 16-color mode
 ### Розробка
 - **Рік випуску:** 1985
+- **Автор:** David Jones, Ed Hickman
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/King_of_the_Castle.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/king-of-the-castle/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=877)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/King_of_the_Castle.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/king_of_the_castle.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1094) *(Telegram-канал Vibrant Waves)*
 
 

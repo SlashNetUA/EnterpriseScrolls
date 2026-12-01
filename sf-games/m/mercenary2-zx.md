@@ -18,19 +18,37 @@ title: "Mercenary: The Second City"
 **ID:** mercenary2-zx
 
 
+**Жанри:** Пригодницька, від першої особи
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_mercenary2-zx_01.png" width="24%">
 <img src="screens/scrn_mercenary2-zx_02.png" width="24%">
 <img src="screens/scrn_mercenary2-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mercenary-2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mercenary: The Second City</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Mercenary2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mercenary-2/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3128/ZX-Spectrum/Mercenary_The_Second_City)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mercenary2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mercenary2.rar)
 
 

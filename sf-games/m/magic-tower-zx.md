@@ -30,6 +30,10 @@ title: "Magic Tower"
 <img src="screens/scrn_magic-tower-zx_03.png" width="24%">
 <img src="screens/scrn_magic-tower-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=magic-tower" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Magic Tower</a>
+
 
 ## Опис
 
@@ -53,9 +57,11 @@ title: "Magic Tower"
 ## Посилання
 - [Домашня сторінка](https://seagal112.itch.io/magic-tower)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Magic_Tower.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/magic-tower/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/spectrum-rol/magic-tower/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/43628/ZX-Spectrum/Magic_Tower)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Magic_Tower.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/magic_tower.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/749) *(Telegram-канал Vibrant Waves)*
 
 

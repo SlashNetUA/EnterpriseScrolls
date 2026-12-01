@@ -40,7 +40,7 @@ title: "Pinball Fantasies"
 - **Мови:** Англійська
 - **Оригінальна платформа:** PC
 ### Загальні системні вимоги
-- **Апаратні:** EP128
+- **Апаратні:** EP128, EP128+RAM
 ### Геймплей
 - **Керування:** Keyboard
 - **Кількість гравців:** 1 player, 2 players (alternate), 3 players (alternate), 4 players (alternate), 5 players (alternate), 6 players (alternate), 7 players (alternate), 8 players (alternate)
@@ -51,11 +51,19 @@ title: "Pinball Fantasies"
 - **Компанія:** Digital Illusions
 
 
+## Посилання
+- [Тема на форумі enterpriseforever](https://enterpriseforever.com/jatekok/pinball-fantasies)
+- [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Pinball_Fantasies.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/fantasies.zip)
+- [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1241) *(Telegram-канал Vibrant Waves)*
+
+
 ## Відео
 
-<iframe src="https://www.youtube.com/embed/PDr3oGVYtR8"  
+<iframe src="https://www.youtube.com/embed/VbDt8aN1_T8"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
+- [Відео](https://youtu.be/PDr3oGVYtR8)
 
 ## [Керування](../controllers.md)
 
@@ -73,3 +81,22 @@ style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 `Space`: поштовх столу  
 `Esc`: вихід з поточної гри
 
+## Детальна інформація
+
+### Системні вимоги  
+
+#### Мінімальні системні вимоги  
+
+Оперативна пам'ять: **128 КБ (або більше)**  
+
+#### Рекомендовані системні вимоги  
+
+Оперативна пам'ять: **192 КБ (або більше)**  
+Швидкість процесора: **6МГц**  
+Системні розширення: EXDOS  
+
+(на конфігураціях з EXDOS та розширенням пам'яті відтворюється уся музика з оригінальної гри)  
+
+### Геймплей  
+
+Для перегляду усіх тонкощів гри зверніться до посібника для оригінальної версії з DOS (але є деякі спрощення геймплею).

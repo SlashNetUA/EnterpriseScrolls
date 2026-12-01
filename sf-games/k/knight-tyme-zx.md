@@ -18,6 +18,12 @@ title: "Knight Tyme"
 **ID:** knight-tyme-zx
 
 
+**Жанри:** Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_knight-tyme-zx_01.png" width="24%">
 <img src="screens/scrn_knight-tyme-zx_02.png" width="24%">
@@ -26,12 +32,20 @@ title: "Knight Tyme"
 
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Knight_Tyme.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/knight-tyme/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2722/ZX-Spectrum/Knight_Tyme)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Knight_Tyme.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/knight_tyme.rar)
 
 

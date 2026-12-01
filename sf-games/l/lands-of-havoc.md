@@ -18,22 +18,44 @@ title: "The Lands of Havoc"
 **ID:** lands-of-havoc
 
 
+**Жанри:** Екшн, Лабіринт
+
+## Примітка
+
+Official release
+
 ## Скріншоти
 <img src="screens/scrn_lands-of-havoc_01.png" width="24%">
 <img src="screens/scrn_lands-of-havoc_02.png" width="24%">
 <img src="screens/scrn_lands-of-havoc_03.png" width="24%">
 <img src="screens/scrn_lands-of-havoc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=lands-of-havoc&v=havoc-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">The Lands of Havoc (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=lands-of-havoc&v=havoc-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">The Lands of Havoc</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+### Геймплей
+- **Керування:** Internal Joy
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 4-color mode
+### Розробка
+- **Рік випуску:** 1985
+- **Автор:** Steve Bak
+- **Компанія:** Entersoft, Microdeal
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Lands_of_Havoc.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/lands-of-havoc/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/jatekok/lands-of-havoc/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Land_of_Havoc.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/land_of_havoc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/485) *(Telegram-канал Vibrant Waves)*
 
 

@@ -18,24 +18,43 @@ title: "Lirus"
 **ID:** lirus-zx
 
 
+**Жанри:** Екшн, Скролшутер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_lirus-zx_01.png" width="24%">
 <img src="screens/scrn_lirus-zx_02.png" width="24%">
 <img src="screens/scrn_lirus-zx_03.png" width="24%">
 <img src="screens/scrn_lirus-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=lirus&v=start" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Lirus</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 2015
+- **Автор:** Denis Grachev
 
 
 ## Посилання
 - [Домашня сторінка](http://www.retrosouls.net/?p=833)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Lirus.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/lirus/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/30228/ZX-Spectrum/Lirus)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Lirus.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/lirus.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/498) *(Telegram-канал Vibrant Waves)*
 
 

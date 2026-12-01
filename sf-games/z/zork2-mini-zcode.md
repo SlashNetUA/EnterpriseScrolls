@@ -28,11 +28,15 @@ title: "Mini-Zork II: The Wizard of Frobozz"
 <img src="screens/scrn_zork2-mini-zcode_01.png" width="24%">
 <img src="screens/scrn_zork2-mini-zcode_02.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mini-zork-2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mini-Zork II: The Wizard of Frobozz</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
 ### Загальні системні вимоги
-- **Апаратні:** EXDOS
+- **Апаратні:** EXDOS, EP64, EP128
 - **Програмні:** IS-DOS
 ### Геймплей
 - **Керування:** Keyboard
@@ -45,7 +49,9 @@ title: "Mini-Zork II: The Wizard of Frobozz"
 
 ## Посилання
 - [Домашня сторінка](https://github.com/eriktorbjorn/minizork2-renovated)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mini-zork-2/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id,9065/Mini-Zork+II:+The+Wizard+of+Frobozz.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mini-Zork_2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mini-zork_2.rar)
 
 

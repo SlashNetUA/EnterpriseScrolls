@@ -18,23 +18,42 @@ title: "Laser Squad: Remix"
 **ID:** laser-squad-remix-zx
 
 
+**Жанри:** Стратегія
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_laser-squad-remix-zx_01.png" width="24%">
 <img src="screens/scrn_laser-squad-remix-zx_02.png" width="24%">
 <img src="screens/scrn_laser-squad-remix-zx_03.png" width="24%">
 <img src="screens/scrn_laser-squad-remix-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=laser-squad-remix" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Laser Squad: Remix</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+### Геймплей
+- **Керування:** Keyboard, External Joy 1, Internal Joy
+- **Кількість гравців:** 1 player, 2 players (versus)
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Laser_Squad_Remix.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/laser-squad-remix/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2814/ZX-Spectrum/Laser_Squad-Remix)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Laser_Squad.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/laser_squad.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/491) *(Telegram-канал Vibrant Waves)*
 
 

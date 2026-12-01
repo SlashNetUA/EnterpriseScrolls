@@ -18,19 +18,36 @@ title: "Lap of the Gods"
 **ID:** lap-of-the-gods-zx
 
 
+**Жанри:** Аркада, Лабіринт, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_lap-of-the-gods-zx_01.png" width="24%">
 <img src="screens/scrn_lap-of-the-gods-zx_02.png" width="24%">
 <img src="screens/scrn_lap-of-the-gods-zx_03.png" width="24%">
 <img src="screens/scrn_lap-of-the-gods-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=lap-of-the-gods" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Lap of the Gods</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/lap-of-the-gods/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2808/ZX-Spectrum/Lap_of_the_Gods)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Lap_of_the_Gods.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/lap_of_the_gods.rar)
 
 

@@ -21,19 +21,36 @@ title: "Leader Board Tournament"
 **ID:** leaderboard-tournament-zx
 
 
+**Жанри:** Спортивна, Гольф
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_leaderboard-tournament-zx_01.png" width="24%">
 <img src="screens/scrn_leaderboard-tournament-zx_02.png" width="24%">
 <img src="screens/scrn_leaderboard-tournament-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=leaderboard-tournament" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Leader Board Tournament</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Leaderboard_Tournament.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/leaderboard-tournament/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2839/ZX-Spectrum/Leader_Board_Tournament)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Leaderboard_Tournament.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/leaderboard_tournament.rar)
 
 

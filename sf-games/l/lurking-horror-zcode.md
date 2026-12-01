@@ -26,9 +26,14 @@ title: "The Lurking Horror"
 <img src="screens/scrn_lurking-horror-zcode_02.png" width="24%">
 <img src="screens/scrn_lurking-horror-zcode_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=the-lurking-horror" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">The Lurking Horror</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Multiplatform
 ### Загальні системні вимоги
 - **Апаратні:** EXDOS
 - **Програмні:** IS-DOS
@@ -42,7 +47,9 @@ title: "The Lurking Horror"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/the-lurking-horror/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id,336/Lurking+Horror,+The.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Lurking_Horror.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/lurking_horror.rar)
 
 

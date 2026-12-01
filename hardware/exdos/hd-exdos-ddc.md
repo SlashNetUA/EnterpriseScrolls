@@ -18,8 +18,8 @@ title: Контролер гнучких дисків «DDC (Disk Drive Controll
 <img src="pics/exdos-ddc_10.jpg" alt="адаптер системної шини Mini DDC" width="18%"> 
 <img src="pics/exdos-ddc_11.jpg" alt="плата контролера гнучких дисків" width="18%"> 
 
-Автор: Jan Versteeg  
-Статус: неактуальний  
+Автор: **Jan Versteeg**  
+Статус: **не актуальне**  
 Підключення: безпосередньо до порта системної шини з напаяним роз'ємом [DIN 41612](https://uk.wikipedia.org/wiki/DIN_41612).  
 
 Конструктивно поєднує в собі контролер та адаптер системної шини [Mini DDC](../system-bus/hd-mini-ddc.md).

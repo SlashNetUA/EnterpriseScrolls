@@ -32,8 +32,8 @@ Unofficial conversion
 
 ## Запустити у web-емуляторі
 
+<a href="https://epemu.enterpriseforever.com/web/?start=heavy-on-the-magick" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Heavy on the Magick (Game)</a>
 <a href="https://epemu.enterpriseforever.com/web/?start=heavy-on-the-magick&v=designer" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Heavy on the Magick (Save Editor)</a>
-<a href="https://epemu.enterpriseforever.com/web/?start=heavy-on-the-magick" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Heavy on the Magick</a>
 
 
 ## Основна інформація

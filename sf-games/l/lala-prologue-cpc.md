@@ -21,22 +21,44 @@ title: "Lala Prologue"
 **ID:** lala-prologue-cpc
 
 
+**Жанри:** Аркада, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_lala-prologue-cpc_01.png" width="24%">
 <img src="screens/scrn_lala-prologue-cpc_02.png" width="24%">
 <img src="screens/scrn_lala-prologue-cpc_03.png" width="24%">
 <img src="screens/scrn_lala-prologue-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=lala-prologue" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Lala Prologue</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Загальні системні вимоги
+- **Апаратні:** EP128
+### Геймплей
+- **Керування:** Internal Joy, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 4-color mode
+### Розробка
+- **Рік випуску:** 2010
+- **Компанія:** Mojon Twins
 
 
 ## Посилання
 - [Домашня сторінка](https://www.mojontwins.com/juegos_mojonos/lala-prologue-cpc/)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Lala_Prologue.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/lala-prologue/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=6246)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Lala_Prologue.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/lala_prologue.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/479) *(Telegram-канал Vibrant Waves)*
 
 

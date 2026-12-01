@@ -21,11 +21,21 @@ title: "Metro-Cross"
 **ID:** metrocross-zx
 
 
+**Жанри:** Аркада, Екшн, Runner
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_metrocross-zx_01.png" width="24%">
 <img src="screens/scrn_metrocross-zx_02.png" width="24%">
 <img src="screens/scrn_metrocross-zx_03.png" width="24%">
 <img src="screens/scrn_metrocross-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=metro-cross" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Metro-Cross</a>
 
 
 ## Основна інформація
@@ -33,11 +43,16 @@ title: "Metro-Cross"
 - **Оригінальна платформа:** ZX Spectrum
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Metro_Cross.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/metro-cross/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3152/ZX-Spectrum/Metro-Cross)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Metro_Cross.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/metro_cross.rar)
 
 

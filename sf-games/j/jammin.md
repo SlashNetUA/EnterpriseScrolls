@@ -23,12 +23,19 @@ title: "Jammin"
 
 **Жанри:** Аркада
 
+## Примітка
+
+Official release
 
 ## Скріншоти
 <img src="screens/scrn_jammin_01.png" width="24%">
 <img src="screens/scrn_jammin_02.png" width="24%">
 <img src="screens/scrn_jammin_03.png" width="24%">
 <img src="screens/scrn_jammin_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=jammin" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jammin</a>
 
 
 ## Основна інформація
@@ -40,11 +47,16 @@ title: "Jammin"
 - **Керування:** Internal Joy
 - **Кількість гравців:** 1 player
 - **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1985
+- **Компанія:** Entersoft
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Jammin.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/jammin/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Jammin.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/jammin.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/467) *(Telegram-канал Vibrant Waves)*
 
 

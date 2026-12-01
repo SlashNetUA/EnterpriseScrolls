@@ -30,6 +30,10 @@ title: "Mieyen"
 <img src="screens/scrn_mieyen_03.png" width="24%">
 <img src="screens/scrn_mieyen_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mieyen" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mieyen</a>
+
 
 ## Опис
 
@@ -54,7 +58,9 @@ title: "Mieyen"
 
 ## Посилання
 - [Домашня сторінка](http://inufuto.web.fc2.com/8bit/mieyen/#ep64)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mieyen/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mieyen.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mieyen.rar)
 - [Завантажити](http://inufuto.web.fc2.com/8bit/ep64/mieyen_rom.zip)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/829) *(Telegram-канал Vibrant Waves)*
 

@@ -30,6 +30,10 @@ title: "MAZY"
 <img src="screens/scrn_mazy_03.png" width="24%">
 <img src="screens/scrn_mazy_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mazy" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">MAZY</a>
+
 
 ## Опис
 
@@ -54,7 +58,9 @@ title: "MAZY"
 ## Посилання
 - [Домашня сторінка](http://inufuto.web.fc2.com/8bit/mazy/#ep64)
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Mazy.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mazy/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mazy.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mazy.rar)
 - [Завантажити](http://inufuto.web.fc2.com/8bit/ep64/mazy_rom.zip)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/825) *(Telegram-канал Vibrant Waves)*
 

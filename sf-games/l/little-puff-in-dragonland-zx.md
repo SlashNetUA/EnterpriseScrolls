@@ -21,11 +21,23 @@ title: "Little Puff"
 **ID:** little-puff-in-dragonland-zx
 
 
+**Жанри:** Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_little-puff-in-dragonland-zx_01.png" width="24%">
 <img src="screens/scrn_little-puff-in-dragonland-zx_02.png" width="24%">
 <img src="screens/scrn_little-puff-in-dragonland-zx_03.png" width="24%">
 <img src="screens/scrn_little-puff-in-dragonland-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=little-puff-in-dragonland&v=48k" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Little Puff (48k)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=little-puff-in-dragonland&v=littlepu-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Little Puff (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=little-puff-in-dragonland&v=littlepu-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Little Puff</a>
 
 
 ## Основна інформація
@@ -33,11 +45,17 @@ title: "Little Puff"
 - **Оригінальна платформа:** ZX Spectrum
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2 (Attus)
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Little_Puff_in_Dragonland.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/little-puff-in-dragonland/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9371/ZX-Spectrum/Little_Puff)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Little_Puff_in_Dragonland.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/little_puff_in_dragonland.rar)
 
 

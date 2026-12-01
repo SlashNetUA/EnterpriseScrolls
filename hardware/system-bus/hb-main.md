@@ -43,14 +43,14 @@ Expansion Motherboard (проект)
 ## Німецька версія
 
 Автор: [Вернер Лінднер](../../peoples/ec-de/pers_werner-lindner.md)  
-Статус: не актуальна
+Статус: **не актуальне**  
 
 [hb-mb-exp-bus](hb-mb-exp-bus.md)  
 [hb-minibus](hb-minibus.md)
 
 ## Данська версія
 
-Статус: не актуальна
+Статус: **не актуальне**  
 
 [Mini DDC](hd-mini-ddc.md)
 

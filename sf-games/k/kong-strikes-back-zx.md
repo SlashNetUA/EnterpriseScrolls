@@ -18,20 +18,37 @@ title: "Kong Strikes Back!"
 **ID:** kong-strikes-back-zx
 
 
+**Жанри:** Аркада
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_kong-strikes-back-zx_01.png" width="24%">
 <img src="screens/scrn_kong-strikes-back-zx_02.png" width="24%">
 <img src="screens/scrn_kong-strikes-back-zx_03.png" width="24%">
 <img src="screens/scrn_kong-strikes-back-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=kong-strikes-back" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Kong Strikes Back!</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1985
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Kong_Strikes_Back.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/kong-strikes-back/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2742/ZX-Spectrum/Kong_Strikes_Back)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Kong_Strikes_Back.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/kong_strikes_back.rar)
 
 

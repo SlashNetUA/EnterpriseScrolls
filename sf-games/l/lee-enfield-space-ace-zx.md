@@ -21,20 +21,37 @@ title: "Lee Enfield Space Ace"
 **ID:** lee-enfield-space-ace-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_lee-enfield-space-ace-zx_01.png" width="24%">
 <img src="screens/scrn_lee-enfield-space-ace-zx_02.png" width="24%">
 <img src="screens/scrn_lee-enfield-space-ace-zx_03.png" width="24%">
 <img src="screens/scrn_lee-enfield-space-ace-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=lee-enfield-space-ace" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Lee Enfield Space Ace</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Lee_Enfield_Space_Ace.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/lee-enfield-space-ace/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2847/ZX-Spectrum/Lee_Enfield_Space_Ace)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Lee_Enfield.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/lee_enfield.rar)
 
 

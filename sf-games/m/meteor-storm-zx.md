@@ -18,20 +18,37 @@ title: "Meteor Storm"
 **ID:** meteor-storm-zx
 
 
+**Жанри:** Екшн, Скролшутер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_meteor-storm-zx_01.png" width="24%">
 <img src="screens/scrn_meteor-storm-zx_02.png" width="24%">
 <img src="screens/scrn_meteor-storm-zx_03.png" width="24%">
 <img src="screens/scrn_meteor-storm-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=meteor-storm" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Meteor Storm</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1982
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Meteor_Storm.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/meteor-storm/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3148/ZX-Spectrum/Meteor_Storm)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Meteor_Strom.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/meteor_storm.rar)
 
 

@@ -18,19 +18,36 @@ title: "Legions of Death"
 **ID:** legions-of-death-zx
 
 
+**Жанри:** Стратегія
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_legions-of-death-zx_01.png" width="24%">
 <img src="screens/scrn_legions-of-death-zx_02.png" width="24%">
 <img src="screens/scrn_legions-of-death-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=legions-of-death" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Legions of Death</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1986, 1990
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Legions_of_Death.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/legions-of-death/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2855/ZX-Spectrum/Legions_of_Death)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Legions_of_Death.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/legions_of_death.rar)
 
 

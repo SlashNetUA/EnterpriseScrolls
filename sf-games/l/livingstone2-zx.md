@@ -21,19 +21,38 @@ title: "Livingstone Supongo II"
 **ID:** livingstone2-zx
 
 
+**Жанри:** Платформер, Аркада
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_livingstone2-zx_01.png" width="24%">
 <img src="screens/scrn_livingstone2-zx_02.png" width="24%">
 <img src="screens/scrn_livingstone2-zx_03.png" width="24%">
 <img src="screens/scrn_livingstone2-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=livingstone-ii&v=part-1" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Livingstone Supongo II (Part 1)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=livingstone-ii&v=part-2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Livingstone Supongo II (Part 2)</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/livingstone-ii/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2904/ZX-Spectrum/Livingstone_Supongo_II)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Livingstone_2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/livingstone_2.rar)
 
 

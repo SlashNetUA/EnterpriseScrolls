@@ -18,22 +18,38 @@ title: "Match Day II"
 **ID:** match-day2-zx
 
 
+**Жанри:** Спортивна, Футбол
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_match-day2-zx_01.png" width="24%">
 <img src="screens/scrn_match-day2-zx_02.png" width="24%">
 <img src="screens/scrn_match-day2-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=match-day-2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Match Day II</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
 ### Геймплей
 - **Кількість гравців:** 1 player, 2 players (cooperative), 2 players (opposing)
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Match_Day2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/match-day-2/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3070/ZX-Spectrum/Match_Day_II)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Match_Day_2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/match_day_2.rar)
 
 
 ## Відео

@@ -30,6 +30,10 @@ title: "Little John Can't Jump"
 <img src="screens/scrn_little-john-cant-jump-agd_03.png" width="24%">
 <img src="screens/scrn_little-john-cant-jump-agd_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=little-john-cant-jump" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Little John Can't Jump</a>
+
 
 ## Опис
 
@@ -55,8 +59,10 @@ title: "Little John Can't Jump"
 ## Посилання
 - [Домашня сторінка](https://ktbproductions.itch.io/enterprise-games)
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Little_John_Cant_Jump.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/little-john-cant-jump/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/44471/ZX-Spectrum/Little_John_Cant_Jump)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Little_John_Cant_Jump.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/little_john_cant_jump.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/943) *(Telegram-канал Vibrant Waves)*
 
 

@@ -18,9 +18,12 @@ title: "Jack's House of Cards"
 **ID:** jacks-house-of-cards
 
 
+**Жанри:** Аркада, Платформер
+
 ## Примітка
 
 This game requires IS-Basic to load
+Official release
 
 ## Скріншоти
 <img src="screens/scrn_jacks-house-of-cards_01.png" width="24%">
@@ -28,20 +31,31 @@ This game requires IS-Basic to load
 <img src="screens/scrn_jacks-house-of-cards_03.png" width="24%">
 <img src="screens/scrn_jacks-house-of-cards_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=jacks-house-of-cards" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jack's House of Cards</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Amstrad CPC
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
 - **Програмні:** IS-Basic
 ### Геймплей
 - **Кількість гравців:** 1 player
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1985
+- **Компанія:** Romik Software
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Jacks_Hause_of_Cards.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/jacks-house-of-cards/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/jatekok/jack-s-house-of-cards/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Jacks_House_of_Cards.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/jacks_house_of_cards.rar)
 
 
 ## Відео

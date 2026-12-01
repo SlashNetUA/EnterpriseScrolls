@@ -21,25 +21,44 @@ title: "Jerusalem"
 **ID:** jerusalem-adv2-bas
 
 
+**Жанри:** Текстова пригода
+
+## Примітка
+
+Recreated game (original release is missing!)
+
 ## Скріншоти
 <img src="screens/scrn_jerusalem-adv2-bas_01.png" width="24%">
 <img src="screens/scrn_jerusalem-adv2-bas_02.png" width="24%">
 <img src="screens/scrn_jerusalem-adv2-bas_03.png" width="24%">
 <img src="screens/scrn_jerusalem-adv2-bas_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=jerusalem-adventure-2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Jerusalem</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
 - **Програмні:** IS-Basic
 ### Геймплей
 - **Керування:** Keyboard
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Text40 mode
+### Розробка
+- **Рік випуску:** 1985
+- **Автор:** László Kiss (Lacika)
+- **Компанія:** Microdeal
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Jerusalem_Adventure_2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/jerusalem-adventure-2/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id,1486/Jerusalem.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Jerusalem_Adventure_2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/jerusalem_adventure_2.rar)
 
 

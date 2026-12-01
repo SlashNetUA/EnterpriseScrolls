@@ -30,6 +30,11 @@ Unofficial version
 <img src="screens/scrn_lemmings-tvc_03.png" width="24%">
 <img src="screens/scrn_lemmings-tvc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=lemmings&v=lemmings-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Lemmings (Game)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=lemmings&v=intro-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Lemmings (Intro)</a>
+
 
 ## Опис
 
@@ -70,15 +75,17 @@ Unofficial version
 - **Додаткові теги:** 16-color mode
 ### Розробка
 - **Рік випуску:** 2026
-- **Автор:** Kis Róbert (AnyStone), Geco, Norbicsek
+- **Автор:** Geco, Norbicsek, Róbert Kis (AnyStone)
 - **Компанія:** AnyStone Games
 
 
 ## Посилання
 - [Домашня сторінка](https://anystone.games/?lang=en&platform=Enterprise+128#en/game-lemmings-ep)
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Ep_Games/Leiras/Lemmings.htm)
-- [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Lemmings.rar)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/lemmings/)
 - [Завантажити](https://downloads.anystone.games/lemmings-ep128)
+- [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Lemmings.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/lemmings.rar)
 
 
 ## Відео

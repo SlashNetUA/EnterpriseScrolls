@@ -18,20 +18,37 @@ title: "Mickey Mouse"
 **ID:** mickey-mouse-zx
 
 
+**Жанри:** Аркада, Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_mickey-mouse-zx_01.png" width="24%">
 <img src="screens/scrn_mickey-mouse-zx_02.png" width="24%">
 <img src="screens/scrn_mickey-mouse-zx_03.png" width="24%">
 <img src="screens/scrn_mickey-mouse-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mickey-mouse" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mickey Mouse</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Mickey_Mouse.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mickey-mouse/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3170/ZX-Spectrum/Mickey_Mouse)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mickey_Mouse.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mickey_mouse.rar)
 
 

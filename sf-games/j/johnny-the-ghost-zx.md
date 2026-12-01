@@ -20,12 +20,19 @@ title: "Johnny the Ghost"
 
 **Жанри:** Логічна, Платформер
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_johnny-the-ghost-zx_01.png" width="24%">
 <img src="screens/scrn_johnny-the-ghost-zx_02.png" width="24%">
 <img src="screens/scrn_johnny-the-ghost-zx_03.png" width="24%">
 <img src="screens/scrn_johnny-the-ghost-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=johnny-the-ghost" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Johnny the Ghost</a>
 
 
 ## Основна інформація
@@ -36,6 +43,7 @@ title: "Johnny the Ghost"
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2
 - **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
 ### Розробка
 - **Рік випуску:** 2023
 - **Автор:** ub880d, Vladimir Kristof, Aki
@@ -43,9 +51,11 @@ title: "Johnny the Ghost"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Johnny_the_Ghost.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/johnny-the-ghost/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/spectrum-rol/johnny-the-ghost/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/42644/ZX-Spectrum/Johnny_the_Ghost)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Johnny_the_Ghost.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/johnny_the_ghost.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/669) *(Telegram-канал Vibrant Waves)*
 
 

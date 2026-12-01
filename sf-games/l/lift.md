@@ -30,6 +30,10 @@ title: "LIFT"
 <img src="screens/scrn_lift_03.png" width="24%">
 <img src="screens/scrn_lift_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=lift" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">LIFT</a>
+
 
 ## Опис
 
@@ -53,7 +57,9 @@ title: "LIFT"
 
 ## Посилання
 - [Домашня сторінка](http://inufuto.web.fc2.com/8bit/lift/#ep64)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/lift/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Lift.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/lift.rar)
 - [Завантажити](http://inufuto.web.fc2.com/8bit/ep64/lift_rom.zip)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/821) *(Telegram-канал Vibrant Waves)*
 

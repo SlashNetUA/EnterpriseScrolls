@@ -21,19 +21,36 @@ title: "Mission Jupiter"
 **ID:** mission-jupiter-zx
 
 
+**Жанри:** Екшн, Шутем-ап
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_mission-jupiter-zx_01.png" width="24%">
 <img src="screens/scrn_mission-jupiter-zx_02.png" width="24%">
 <img src="screens/scrn_mission-jupiter-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=mission-jupiter" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Mission Jupiter</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Mission_Jupiter.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/mission-jupiter/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9378/ZX-Spectrum/Mission_Jupiter)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Mission_Jupiter.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/mission_jupiter.rar)
 
 

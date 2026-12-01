@@ -10,7 +10,7 @@
 
 
 
-- △ [﻿Tejútvesztő](labirinth.md)
+- △ [Tejútvesztő](labirinth.md)
 - △ [Labirinth](labirinth-n2.md)
 - 𝔹 [Labirintus](labirintus-bas.md)
 - 𝔹 [Labirintus](labirintus-n2-bas.md)

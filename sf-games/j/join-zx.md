@@ -20,12 +20,19 @@ title: "Join"
 
 **Жанри:** Екшн
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_join-zx_01.png" width="24%">
 <img src="screens/scrn_join-zx_02.png" width="24%">
 <img src="screens/scrn_join-zx_03.png" width="24%">
 <img src="screens/scrn_join-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=join" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Join</a>
 
 
 ## Основна інформація
@@ -36,7 +43,7 @@ title: "Join"
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1
 - **Кількість гравців:** 1 player
-- **Додаткові теги:** Gradient graphics
+- **Додаткові теги:** Gradient graphics, Attribute mode
 ### Розробка
 - **Рік випуску:** 2011
 - **Автор:** Denis Grachev
@@ -46,9 +53,11 @@ title: "Join"
 ## Посилання
 - [Домашня сторінка](https://www.retrosouls.net/?page_id=848)
 - [Опис на ep128.hu (угорською)](http://ep128.hu/Games/Join.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/join/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/spectrum-rol/join/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/26112/ZX-Spectrum/Join)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Join.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/join.rar)
 
 
 ## Відео

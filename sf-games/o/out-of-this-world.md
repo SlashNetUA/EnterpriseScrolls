@@ -21,22 +21,44 @@ title: "Out of this World"
 **ID:** out-of-this-world
 
 
+**Жанри:** Аркада, Екшн, Runner
+
+## Примітка
+
+Official release
+
 ## Скріншоти
 <img src="screens/scrn_out-of-this-world_01.png" width="24%">
 <img src="screens/scrn_out-of-this-world_02.png" width="24%">
 <img src="screens/scrn_out-of-this-world_03.png" width="24%">
 <img src="screens/scrn_out-of-this-world_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=magic-ball&v=trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Out of this World (Magic Ball - TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=magic-ball" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Out of this World (Magic Ball)</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 16-color mode, 4-color mode
+### Розробка
+- **Рік випуску:** 1987
+- **Автор:** Andrew Richards
+- **Компанія:** BoxSoft
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Magicball.htm)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Out_of_this_World.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/magic-ball/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Magicball.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/magicball.rar)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Out_of_this_World.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/516?single) *(Telegram-канал Vibrant Waves)*
 

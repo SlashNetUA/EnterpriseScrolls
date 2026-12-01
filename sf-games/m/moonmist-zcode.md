@@ -27,6 +27,10 @@ title: "Moonmist"
 <img src="screens/scrn_moonmist-zcode_03.png" width="24%">
 <img src="screens/scrn_moonmist-zcode_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=moonmist" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Moonmist</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
@@ -43,7 +47,9 @@ title: "Moonmist"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/moonmist/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id,363/Moonmist.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Moonmist.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/moonmist.rar)
 
 

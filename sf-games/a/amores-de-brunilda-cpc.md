@@ -33,6 +33,10 @@ title: "Los Amores de Brunilda"
 <img src="screens/scrn_amores-de-brunilda-cpc_03.png" width="24%">
 <img src="screens/scrn_amores-de-brunilda-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=los-amores-de-brunilda" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Los Amores de Brunilda</a>
+
 
 ## Опис
 
@@ -66,9 +70,11 @@ title: "Los Amores de Brunilda"
 
 ## Посилання
 - [Домашня сторінка](http://www.retroworks.es/php/game_en.php?id=11)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/los-amores-de-brunilda/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/cpc-rl/los-amores-de-brunilda/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com//index.php?page=detail&num=18484)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Los_Amores_de_Brunilda.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/los_amores_de_brunilda.rar)
 
 
 ## Відео

@@ -30,6 +30,10 @@ title: "Monty on the Run"
 <img src="screens/scrn_monty-on-the-run-tvc_03.png" width="24%">
 <img src="screens/scrn_monty-on-the-run-tvc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=monty-on-the-run&v=tvc" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Monty on the Run</a>
+
 
 ## Опис
 
@@ -54,8 +58,10 @@ title: "Monty on the Run"
 
 ## Посилання
 - [Домашня сторінка](https://www.doberdobrothers.hu/?page_id=2093)
-- [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Monty_on_the_Run_TVC.rar)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/monty-on-the-run/)
 - [Завантажити](http://doberdobrothers.hu/ep128_files/monty_on_the_run_ep128.rar)
+- [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Monty_on_the_Run_TVC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/monty_on_the_run_tvc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/757) *(Telegram-канал Vibrant Waves)*
 
 

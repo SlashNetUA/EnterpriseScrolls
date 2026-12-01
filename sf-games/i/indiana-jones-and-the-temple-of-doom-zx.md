@@ -30,6 +30,10 @@ Unofficial conversion
 <img src="screens/scrn_indiana-jones-and-the-temple-of-doom-zx_03.png" width="24%">
 <img src="screens/scrn_indiana-jones-and-the-temple-of-doom-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=indiana-jones-and-the-temple-of-doom" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Indiana Jones and the Temple of Doom</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
