@@ -9,6 +9,8 @@ title: "Програмування"
 
 ----
 
+# Класичні мови програмування
+
 [IS-Basic](is-basic.md)
 
 [HiSoft Pascal](hisoft-pascal.md)
@@ -32,11 +34,13 @@ title: "Програмування"
 
 [DevTool](devtool/dt-main.md)
 
+[Klive IDE](klive-ide/klive-ide-main.md)
+
 [MPAGD](mpagd/mpagd-main.md)
 
 [CPCTelera](cpctelera/main.md)
 
-[sjasm](sjasm/sjasm-main.md)
+[SjASM](sjasm/sjasm-main.md)
 
 [z88dk](z88dk/z88dk-main.md)
 

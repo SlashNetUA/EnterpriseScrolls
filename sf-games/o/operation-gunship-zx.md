@@ -30,6 +30,10 @@ title: "Operation Gunship"
 <img src="screens/scrn_operation-gunship-zx_03.png" width="24%">
 <img src="screens/scrn_operation-gunship-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=operation-gunship" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Operation Gunship</a>
+
 
 ## Опис
 
@@ -60,8 +64,10 @@ title: "Operation Gunship"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Operation_Gunship.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/operation-gunship/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9386/ZX-Spectrum/Operation_Gunship)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Operation_Gunship.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/operation_gunship.rar)
 
 
 ## [Керування](../controllers.md)

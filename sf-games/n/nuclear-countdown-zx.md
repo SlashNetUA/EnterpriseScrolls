@@ -18,20 +18,38 @@ title: "Nuclear Countdown"
 **ID:** nuclear-countdown-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_nuclear-countdown-zx_01.png" width="24%">
 <img src="screens/scrn_nuclear-countdown-zx_02.png" width="24%">
 <img src="screens/scrn_nuclear-countdown-zx_03.png" width="24%">
 <img src="screens/scrn_nuclear-countdown-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nuclear-countdown" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Nuclear Countdown</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nuclear-countdown/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3472/ZX-Spectrum/Nuclear_Countdown)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Nuclear_Countdown.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nuclear_countdown.rar)
 
 

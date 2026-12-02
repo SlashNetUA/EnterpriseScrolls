@@ -37,6 +37,7 @@ Official release
 
 <a href="https://epemu.enterpriseforever.com/web/?start=magic-ball&v=trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Out of this World (Magic Ball - TRN)</a>
 <a href="https://epemu.enterpriseforever.com/web/?start=magic-ball" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Out of this World (Magic Ball)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=out-of-this-world&v=ep128" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Out of this World</a>
 
 
 ## Основна інформація
@@ -57,9 +58,11 @@ Official release
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Magicball.htm)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Out_of_this_World.htm)
 - [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/magic-ball/)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/out-of-this-world/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Magicball.rar)
 - [Завантажити](https://programs.enterpriseforever.com/downloads/magicball.rar)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Out_of_this_World.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/out_of_this_world.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/516?single) *(Telegram-канал Vibrant Waves)*
 
 

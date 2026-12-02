@@ -18,20 +18,36 @@ title: "Nosferatu the Vampyre"
 **ID:** nosferatu-the-vampyre-zx
 
 
+**Жанри:** Аркада, Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_nosferatu-the-vampyre-zx_01.png" width="24%">
 <img src="screens/scrn_nosferatu-the-vampyre-zx_02.png" width="24%">
 <img src="screens/scrn_nosferatu-the-vampyre-zx_03.png" width="24%">
 <img src="screens/scrn_nosferatu-the-vampyre-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nosferatu-the-vampyre" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Nosferatu the Vampyre</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode, Isometric
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nosferatu-the-vampyre/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3462/ZX-Spectrum/Nosferatu_the_Vampyre)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Nosferatu_the_Vampyre.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nosferatu_the_vampyre.rar)
 
 

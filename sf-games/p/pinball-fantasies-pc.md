@@ -42,7 +42,7 @@ title: "Pinball Fantasies"
 ### Загальні системні вимоги
 - **Апаратні:** EP128, EP128+RAM
 ### Геймплей
-- **Керування:** Keyboard
+- **Керування:** Keyboard, External Joy 1
 - **Кількість гравців:** 1 player, 2 players (alternate), 3 players (alternate), 4 players (alternate), 5 players (alternate), 6 players (alternate), 7 players (alternate), 8 players (alternate)
 - **Додаткові теги:** 16-color mode
 ### Розробка
@@ -52,6 +52,7 @@ title: "Pinball Fantasies"
 
 
 ## Посилання
+- [Опис на ep128.hu (угорською)](https://www.ep128.hu/Ep_Games/Leiras/Pinball_Fantasies.htm)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/jatekok/pinball-fantasies)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Pinball_Fantasies.rar)
 - [Завантажити](https://programs.enterpriseforever.com/downloads/fantasies.zip)

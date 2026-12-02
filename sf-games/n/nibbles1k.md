@@ -18,20 +18,42 @@ title: "Nibbles 1k"
 **ID:** nibbles1k
 
 
+**Жанри:** Аркада, Змійко-подібна
+
+## Примітка
+
+Homebrew
+
 ## Скріншоти
 <img src="screens/scrn_nibbles1k_01.png" width="24%">
 <img src="screens/scrn_nibbles1k_02.png" width="24%">
 <img src="screens/scrn_nibbles1k_03.png" width="24%">
 <img src="screens/scrn_nibbles1k_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nibbles-1k" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Nibbles 1k</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
+### Загальні системні вимоги
+- **Апаратні:** EP128, EP64
+- **Програмні:** EXOS 2.1
 ### Геймплей
 - **Керування:** Internal Joy, External Joy 1
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Text40 mode
+### Розробка
+- **Рік випуску:** 2005
+- **Автор:** Zoltán Povázsay (Povi)
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Nibbles_1k.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nibbles-1k/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Nibbles_1k.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nibbles_1k.rar)
 
 

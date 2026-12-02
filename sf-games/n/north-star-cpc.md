@@ -18,11 +18,21 @@ title: "North Star"
 **ID:** north-star-cpc
 
 
+**Жанри:** Екшн, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_north-star-cpc_01.png" width="24%">
 <img src="screens/scrn_north-star-cpc_02.png" width="24%">
 <img src="screens/scrn_north-star-cpc_03.png" width="24%">
 <img src="screens/scrn_north-star-cpc_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=northstar&v=cpc" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">North Star</a>
 
 
 ## Основна інформація
@@ -32,12 +42,17 @@ title: "North Star"
 - **Апаратні:** EP64, EP128
 ### Геймплей
 - **Керування:** Internal Joy, External Joy 2
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/NorthStar.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/northstar/#northstar-amstrad-cpc)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=1533)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/NorthStar_CPC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/northstar_cpc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/594) *(Telegram-канал Vibrant Waves)*
 
 

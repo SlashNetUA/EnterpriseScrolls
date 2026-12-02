@@ -18,20 +18,38 @@ title: "The New Zealand Story"
 **ID:** new-zealand-story-zx
 
 
+**Жанри:** Аркада, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_new-zealand-story-zx_01.png" width="24%">
 <img src="screens/scrn_new-zealand-story-zx_02.png" width="24%">
 <img src="screens/scrn_new-zealand-story-zx_03.png" width="24%">
 <img src="screens/scrn_new-zealand-story-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=the-newzealand-story&v=nzs128-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">The New Zealand Story</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/NewZealand_Story.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/the-newzealand-story/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3399/ZX-Spectrum/The_New_Zealand_Story)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/New_Zealand_Story.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/new_zealand_story.rar)
 
 

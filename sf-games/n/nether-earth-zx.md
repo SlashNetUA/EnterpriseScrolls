@@ -18,11 +18,21 @@ title: "Nether Earth"
 **ID:** nether-earth-zx
 
 
+**Жанри:** Стратегія
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_nether-earth-zx_01.png" width="24%">
 <img src="screens/scrn_nether-earth-zx_02.png" width="24%">
 <img src="screens/scrn_nether-earth-zx_03.png" width="24%">
 <img src="screens/scrn_nether-earth-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nether-earth" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Nether Earth (HUN)</a>
 
 
 ## Основна інформація
@@ -31,11 +41,16 @@ title: "Nether Earth"
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2 (only HU ver)
 - **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Nether_Earth.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nether-earth/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3391/ZX-Spectrum/Nether_Earth)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Nether_Earth.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nether_earth.rar)
 
 

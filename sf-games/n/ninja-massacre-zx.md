@@ -18,18 +18,35 @@ title: "Ninja Massacre"
 **ID:** ninja-massacre-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_ninja-massacre-zx_01.png" width="24%">
 <img src="screens/scrn_ninja-massacre-zx_02.png" width="24%">
 <img src="screens/scrn_ninja-massacre-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=ninja-massacre" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Ninja Massacre</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/ninja-massacre/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9384/ZX-Spectrum/Ninja_Massacre)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Ninja_Massacre.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/ninja_massacre.rar)
 
 

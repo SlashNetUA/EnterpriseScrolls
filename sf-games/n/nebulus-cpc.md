@@ -33,6 +33,10 @@ title: "Nebulus"
 <img src="screens/scrn_nebulus-cpc_03.png" width="24%">
 <img src="screens/scrn_nebulus-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nebulus&v=cpc" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Nebulus</a>
+
 
 ## Опис
 
@@ -55,8 +59,10 @@ title: "Nebulus"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Nebulus.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nebulus/#nebulus-amstrad-cpc)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=1499)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Nebulus_CPC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nebulus_cpc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/39) *(Telegram-канал Vibrant Waves)*
 
 

@@ -18,19 +18,31 @@ title: "Orient Express"
 **ID:** orient-express
 
 
+**Жанри:** Логічна, Екшн
+
+## Примітка
+
+Official release
+
 ## Скріншоти
 <img src="screens/scrn_orient-express_01.png" width="24%">
 <img src="screens/scrn_orient-express_02.png" width="24%">
 <img src="screens/scrn_orient-express_03.png" width="24%">
 <img src="screens/scrn_orient-express_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=orient-express" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Orient Express</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
 ### Геймплей
 - **Кількість гравців:** 1 player, 2 players (alternate), 3 players (alternate), 4 players (alternate)
+- **Додаткові теги:** 4-color mode
 ### Розробка
 - **Рік випуску:** 1985
 - **Автор:** P. Bates, Ed Hickman
@@ -39,7 +51,9 @@ title: "Orient Express"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Orient_Express.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/orient-express/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Orient_Express.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/orient_express.rar)
 
 
 ## Відео

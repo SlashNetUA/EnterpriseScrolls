@@ -18,11 +18,21 @@ title: "North & South"
 **ID:** north-and-south-cpc
 
 
+**Жанри:** Екшн, Стратегія, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_north-and-south-cpc_01.png" width="24%">
 <img src="screens/scrn_north-and-south-cpc_02.png" width="24%">
 <img src="screens/scrn_north-and-south-cpc_03.png" width="24%">
 <img src="screens/scrn_north-and-south-cpc_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=north-south" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">North & South</a>
 
 
 ## Основна інформація
@@ -32,12 +42,17 @@ title: "North & South"
 - **Апаратні:** EP128, EP128+RAM
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/North_and_South.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/north-south/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=138)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/North&South.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/north_south.rar)
 
 
 ## Відео

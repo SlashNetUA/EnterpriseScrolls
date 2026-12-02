@@ -1,11 +1,11 @@
 ---
-title: "DevTool"
+title: DevTool
 ---
 # DevTool
 
 ![](pics/devtool-ico.png)
 
-Універсальний інструментарій від [Doberdo Brothers](../../peoples/community/team/doberdo_brothers.md) для розробки програм для наступних платформ:
+Універсальний інструментарій від [Doberdo Brothers](../../peoples/community/team/doberdo_brothers.md) для розробки програм на асемблері та Small C для наступних платформ:
 
 - Videoton TV-Computer
 - Enterprise 64/128
@@ -15,6 +15,11 @@ title: "DevTool"
 - HT1080z / TRS80
 - Amstrad CPC
 - ZX Spectrum
+
+
+<div style="text-align:center;">
+<img src="pics/scrn_devtool-main-window.png" alt="" width="50%"></div>
+
 
 Програму створив: [Tamás Major](../../peoples/community/t_major.md)  
 Емулятор для дебагу створив: Attila Grósz  

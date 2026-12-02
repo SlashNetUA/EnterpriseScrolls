@@ -34,6 +34,10 @@ title: "Noon 30 Shovel Duck Featuring Dollar Bill"
 <img src="screens/scrn_shovel-duck-agd_03.png" width="24%">
 <img src="screens/scrn_shovel-duck-agd_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=noon-30-shovel-duck" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Noon 30 Shovel Duck Featuring Dollar Bill</a>
+
 
 ## Опис
 
@@ -60,8 +64,10 @@ title: "Noon 30 Shovel Duck Featuring Dollar Bill"
 
 ## Посилання
 - [Домашня сторінка](https://ktbproductions.itch.io/enterprise-games)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/noon-30-shovel-duck/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/42634/ZX-Spectrum/Noon30_Shovel_Duck)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Noon_30_Shovel_Duck.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/noon_30_shovel_duck.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/919) *(Telegram-канал Vibrant Waves)*
 
 

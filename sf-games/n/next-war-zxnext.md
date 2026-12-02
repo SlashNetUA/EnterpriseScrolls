@@ -20,12 +20,19 @@ title: "The Next War"
 
 **Жанри:** Стратегія, Тауер дефенс
 
+## Примітка
+
+Approved conversion
 
 ## Скріншоти
 <img src="screens/scrn_next-war-zxnext_01.png" width="24%">
 <img src="screens/scrn_next-war-zxnext_02.png" width="24%">
 <img src="screens/scrn_next-war-zxnext_03.png" width="24%">
 <img src="screens/scrn_next-war-zxnext_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=the-next-war" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">The Next War</a>
 
 
 ## Основна інформація
@@ -45,9 +52,11 @@ title: "The Next War"
 ## Посилання
 - [Домашня сторінка](https://lpotamianos.itch.io/the-next-war)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Next_War.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/the-next-war/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/spectrum-rol/the-next-war/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/index.php?cat=96&id=37650)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Next_War.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/next_war.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/564) *(Telegram-канал Vibrant Waves)*
 
 

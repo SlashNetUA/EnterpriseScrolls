@@ -3,7 +3,9 @@ title: Програмування відеопроцесора Nick
 ---
 # Nick
 
-[http://ep.lgb.hu/doc/Nick.html](http://ep.lgb.hu/doc/Nick.html)
+[Nick Chip Programmers Guide](http://ep.lgb.hu/doc/Nick.html)
+
+[NICK: A Picture Built Slot by Slot](https://kliveide.net/en/under-the-hood/emulator-internals/ep-nick/) (опис роботи відеопроцесора з сайту середовища розробки Klive IDE)
 
 # Програмування чипа Nick
 

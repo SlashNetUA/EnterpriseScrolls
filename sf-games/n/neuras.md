@@ -30,6 +30,10 @@ title: "NEURAS"
 <img src="screens/scrn_neuras_03.png" width="24%">
 <img src="screens/scrn_neuras_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=neuras" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">NEURAS</a>
+
 
 ## Опис
 
@@ -54,7 +58,9 @@ title: "NEURAS"
 ## Посилання
 - [Домашня сторінка](http://inufuto.web.fc2.com/8bit/neuras/#ep64)
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Neuras.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/neuras/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Neuras.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/neuras.rar)
 - [Завантажити](http://inufuto.web.fc2.com/8bit/ep64/neuras_rom.zip)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/833) *(Telegram-канал Vibrant Waves)*
 

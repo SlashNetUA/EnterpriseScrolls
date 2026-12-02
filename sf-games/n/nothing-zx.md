@@ -30,6 +30,10 @@ Approved conversion from ZX Spectrum
 <img src="screens/scrn_nothing-zx_03.png" width="24%">
 <img src="screens/scrn_nothing-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nothing" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Nothing</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
@@ -46,9 +50,11 @@ Approved conversion from ZX Spectrum
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nothing/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/spectrum-rol/nothing/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/37008/ZX-Spectrum/Nothing)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Nothing.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nothing.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1154) *(Telegram-канал Vibrant Waves)*
 
 

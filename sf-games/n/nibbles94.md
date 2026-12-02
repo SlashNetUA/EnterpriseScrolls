@@ -27,6 +27,10 @@ title: "Nibbles '94"
 <img src="screens/scrn_nibbles94_03.png" width="24%">
 <img src="screens/scrn_nibbles94_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nibbles" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Nibbles '94</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
@@ -34,6 +38,7 @@ title: "Nibbles '94"
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2
 - **Кількість гравців:** 1 player, 2 players (cooperative)
+- **Додаткові теги:** 4-color mode
 ### Розробка
 - **Рік випуску:** 1994
 - **Автор:** Vincze Béla György (EDC)
@@ -42,7 +47,9 @@ title: "Nibbles '94"
 ## Посилання
 - [Домашня сторінка](https://web.archive.org/web/20020603121054/http://www.hszk.bme.hu/~vb021/myworks.html)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Nibbles.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nibbles/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Nibbles.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nibbles.rar)
 
 
 ## Відео

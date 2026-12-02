@@ -21,19 +21,38 @@ title: "N.E.I.L. Android"
 **ID:** n-e-i-l-android-zx
 
 
+**Жанри:** Екшн, Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_n-e-i-l-android-zx_01.png" width="24%">
 <img src="screens/scrn_n-e-i-l-android-zx_02.png" width="24%">
 <img src="screens/scrn_n-e-i-l-android-zx_03.png" width="24%">
 <img src="screens/scrn_n-e-i-l-android-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=neil-android" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">N.E.I.L. Android</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/neil-android/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3384/ZX-Spectrum/NEIL_Android)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Neil.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/neil.rar)
 
 

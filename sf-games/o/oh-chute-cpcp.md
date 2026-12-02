@@ -30,6 +30,10 @@ title: "Oh Chute!"
 <img src="screens/scrn_oh-chute-cpcp_03.png" width="24%">
 <img src="screens/scrn_oh-chute-cpcp_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=oh-chute" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Oh Chute!</a>
+
 
 ## Опис
 
@@ -55,9 +59,11 @@ Amstrad GX4000
 ## Посилання
 - [Домашня сторінка](https://cwiiis.itch.io/oh-chute)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/OhChute.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/oh-chute/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/cpc-rl/oh-chute!/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com//index.php?page=detail&num=19279)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Oh_Chute.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/oh_chute.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/678) *(Telegram-канал Vibrant Waves)*
 
 

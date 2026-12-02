@@ -18,19 +18,37 @@ title: "Nautilus"
 **ID:** nautilus
 
 
+**Жанри:** Симулятор
+
+## Примітка
+
+Official release
+
 ## Скріншоти
 <img src="screens/scrn_nautilus_01.png" width="24%">
 <img src="screens/scrn_nautilus_02.png" width="24%">
 <img src="screens/scrn_nautilus_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nautilus" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Nautilus</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Ocean_Conquest.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nautilus/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3482/ZX-Spectrum/Nautilus)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Nautilus.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nautilus.rar)
 
 

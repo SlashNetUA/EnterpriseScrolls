@@ -21,19 +21,36 @@ title: "Drazen Petrovic Basket"
 **ID:** drazen-petrovic-basket-zx
 
 
+**Жанри:** Спортивна, Basketball
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_drazen-petrovic-basket-zx_01.png" width="24%">
 <img src="screens/scrn_drazen-petrovic-basket-zx_02.png" width="24%">
 <img src="screens/scrn_drazen-petrovic-basket-zx_03.png" width="24%">
 <img src="screens/scrn_drazen-petrovic-basket-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nicholson-basket-ball" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Drazen Petrovic Basket</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nicholson-basket-ball/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/1516/ZX-Spectrum/Drazen_Petrovic_Basket)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Nicholson_BasketBall.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nicholson_basketball.rar)
 
 

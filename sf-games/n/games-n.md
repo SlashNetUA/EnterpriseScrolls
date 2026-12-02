@@ -32,7 +32,7 @@
 - △ [The Neverending Story](neverending-story-zx.md)
 - △ [New York Warriors](new-york-warriors-zx.md)
 - △ [The New Zealand Story](new-zealand-story-zx.md)
-- △ [﻿Newton Almája](newton-almaja.md)
+- △ [Newton Almája](newton-almaja.md)
 - △ [The Next War](next-war-zxnext.md)
 - △ [Nibbles 1k](nibbles1k.md)
 - △ [Nibbles '94](nibbles94.md)

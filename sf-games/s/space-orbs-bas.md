@@ -18,8 +18,11 @@ title: "Space Orbs"
 **ID:** space-orbs-bas
 
 
-**Жанри:** Аркада
+**Жанри:** Екшн
 
+## Примітка
+
+Official release
 
 ## Скріншоти
 <img src="screens/scrn_space-orbs-bas_01.png" width="24%">
@@ -27,9 +30,14 @@ title: "Space Orbs"
 <img src="screens/scrn_space-orbs-bas_03.png" width="24%">
 <img src="screens/scrn_space-orbs-bas_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=orbs" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Space Orbs</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
 - **Програмні:** IS-Basic
@@ -45,6 +53,8 @@ title: "Space Orbs"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Orbs.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/orbs/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Orbs.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/orbs.rar)
 
 

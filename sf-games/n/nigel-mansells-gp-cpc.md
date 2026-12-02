@@ -18,21 +18,39 @@ title: "Nigel Mansell's Grand Prix"
 **ID:** nigel-mansells-gp-cpc
 
 
+**Жанри:** Перегони, Спортивна
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_nigel-mansells-gp-cpc_01.png" width="24%">
 <img src="screens/scrn_nigel-mansells-gp-cpc_02.png" width="24%">
 <img src="screens/scrn_nigel-mansells-gp-cpc_03.png" width="24%">
 <img src="screens/scrn_nigel-mansells-gp-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=nigel-mansells-grand-prix" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Nigel Mansell's Grand Prix</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 4-color mode, 16-color mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Nigel_Mansells_Grand_Prix.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/nigel-mansells-grand-prix/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=1511)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Nigel_Mansells_Grand_Prix.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/nigel_mansells_grand_prix.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/569?single) *(Telegram-канал Vibrant Waves)*
 
 

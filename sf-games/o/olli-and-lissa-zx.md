@@ -18,20 +18,38 @@ title: "Olli & Lissa: The Ghost of Shilmoore Castle"
 **ID:** olli-and-lissa-zx
 
 
+**Жанри:** Аркада, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_olli-and-lissa-zx_01.png" width="24%">
 <img src="screens/scrn_olli-and-lissa-zx_02.png" width="24%">
 <img src="screens/scrn_olli-and-lissa-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=olli-lissa&v=bam-olli-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Olli & Lissa: The Ghost of Shilmoore Castle (BAM - TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=olli-lissa&v=bam-olli-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Olli & Lissa: The Ghost of Shilmoore Castle (BAM)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=olli-lissa" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Olli & Lissa: The Ghost of Shilmoore Castle</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Olly&Lissa.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/olli-lissa/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3503/ZX-Spectrum/Olli_and_Lissa)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Olli_and_Lissa.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/olli_and_lissa.rar)
 
 
