@@ -68,7 +68,7 @@ title: "Atic Atac"
 <iframe src="https://www.youtube.com/embed/sRyE2Y38ugY"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/T4Cd-nfHwU8)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/T4Cd-nfHwU8)   
 
 ## [Керування](../controllers.md)
 

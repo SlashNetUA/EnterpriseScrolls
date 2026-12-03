@@ -56,7 +56,7 @@ title: "Starstrike 3D"
 <iframe src="https://www.youtube.com/embed/fzgrmOVv1eg"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=ykvALS2IeKM)
-- [Відео](https://youtu.be/a7eXjgqOAUU)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=ykvALS2IeKM)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/a7eXjgqOAUU)   
 
 

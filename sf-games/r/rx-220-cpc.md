@@ -44,6 +44,6 @@ title: "RX 220"
 <iframe src="https://www.youtube.com/embed/vs_NRzT7IEs"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=LJFzX4aAX-k)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=LJFzX4aAX-k)   
 
 

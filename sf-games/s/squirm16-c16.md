@@ -63,7 +63,7 @@ Commodore 64
 <iframe src="https://www.youtube.com/embed/cSfx-C0ePpA"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/1YNSxdI-ZT0)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/1YNSxdI-ZT0)   
 
 ## [Керування](../controllers.md)
 

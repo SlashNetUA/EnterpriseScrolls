@@ -61,6 +61,6 @@ Approved conversion
 <iframe src="https://www.youtube.com/embed/NpLtcljN91o"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/P2XoDezu6K8)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/P2XoDezu6K8)   
 
 

@@ -72,10 +72,10 @@ title: "Best Practice"
 <iframe src="https://www.youtube.com/embed/J4k4qZ6Ayas"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/rxwNAoErGdQ)
-- [Відео](https://youtu.be/NBNYeOm8wXQ)
-- [Відео](https://www.youtube.com/watch?v=BeWB2qWju2U)
-- [Відео](https://www.youtube.com/watch?v=wwKmYbV6PVk)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/rxwNAoErGdQ)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/NBNYeOm8wXQ)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=BeWB2qWju2U)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=wwKmYbV6PVk)   
 
 ## [Керування](../controllers.md)
 

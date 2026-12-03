@@ -43,7 +43,7 @@ title: "Rescue from Zylon"
 <iframe src="https://www.youtube.com/embed/4s4Hb56hDo4"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=Q0kIsCJ_8Ow)
-- [Відео](https://youtu.be/M2bfBpn4y6Y)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=Q0kIsCJ_8Ow)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/M2bfBpn4y6Y)   
 
 

@@ -68,7 +68,7 @@ title: "Banana 2"
 <iframe src="https://www.youtube.com/embed/uVIQ_sS5iew"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/rBWwq4FIwSM)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/rBWwq4FIwSM)   
 
 ## [Керування](../controllers.md)
 

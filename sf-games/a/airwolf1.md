@@ -67,7 +67,7 @@ title: "Airwolf"
 <iframe src="https://www.youtube.com/embed/lE9c4rWqq7E"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=oPPp56yRnvg)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=oPPp56yRnvg)   
 
 
 ## Детальна інформація

@@ -64,11 +64,13 @@ title: "Pinball Fantasies"
 <iframe src="https://www.youtube.com/embed/VbDt8aN1_T8"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/PDr3oGVYtR8)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/PDr3oGVYtR8)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=4gmYqn1kLUs)   
 
 ## [Керування](../controllers.md)
 
 `Keyboard`  
+`External Joystick 1`  
 
 **Налаштування гри:**  
 `F1`-`F8`: вибір кількості гравців (1-8)  
@@ -78,8 +80,8 @@ style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
 **Гра:**  
 `Down` (утримувати): відтягнути пружину (відпустіть, щоб запустити кульку)  
-`LeftShift`/`RightShift`: керування фліперами (та перемикання деяких лампочок)  
-`Space`: поштовх столу  
+`LeftShift` / `RightShift` / `Fire1`(ExtJoy) / `Fire2`(ExtJoy): керування фліперами (та перемикання деяких лампочок)  
+`Space` / `Up`(ExtJoy): поштовх столу  
 `Esc`: вихід з поточної гри
 
 ## Детальна інформація

@@ -42,7 +42,7 @@ title: "Puck Man"
 <iframe src="https://www.youtube.com/embed/aAtNYtoN8ZE"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=IN9oN7MM5As)
-- [Відео](https://youtu.be/-EDriajVixM)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=IN9oN7MM5As)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/-EDriajVixM)   
 
 

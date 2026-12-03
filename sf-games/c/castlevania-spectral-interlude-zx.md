@@ -72,6 +72,6 @@ title: "Castlevania: Spectral Interlude"
 <iframe src="https://www.youtube.com/embed/jnsHXZI2WbI"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/F0k7XTialG8)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/F0k7XTialG8)   
 
 

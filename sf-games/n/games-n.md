@@ -54,7 +54,7 @@
 - △ [Nodes of Yesod](nodes-of-yesod-zx.md)
 - △ [Nonamed](nonamed-zx.md)
 - △ [North & South](north-and-south-cpc.md)
-- △ [Nortn & South](north-and-south-zx.md)
+- △ [North & South](north-and-south-zx.md)
 - △ [North Star](north-star-cpc.md)
 - △ [North Star](north-star-zx.md)
 - △ [Nosferatu the Vampyre](nosferatu-the-vampyre-zx.md)

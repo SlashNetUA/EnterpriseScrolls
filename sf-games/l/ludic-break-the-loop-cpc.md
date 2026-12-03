@@ -65,6 +65,6 @@ Official port
 <iframe src="https://www.youtube.com/embed/w1G1yDN1A2c"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/TyTChiUb08g)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/TyTChiUb08g)   
 
 

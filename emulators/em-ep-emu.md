@@ -17,3 +17,7 @@ title: Емулятор «EP-emu»
 
 <iframe src="https://www.youtube.com/embed/gwyDnrLHVH4"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
+
+![](../assets/icons/logo-youtube_01.svg) [EP-emu - Trainer funkció](https://www.youtube.com/watch?v=ttyb76qWS7A)  
+![](../assets/icons/logo-youtube_01.svg) [EP-emu - RAM disk és storage funkciók](https://www.youtube.com/watch?v=a4HfkFDFX2k)  
+![](../assets/icons/logo-youtube_01.svg) [EP-emu - BASIC export és import](https://www.youtube.com/watch?v=BL3jqCvve6g)  

@@ -63,7 +63,7 @@ title: "Race Ace"
 <iframe src="https://www.youtube.com/embed/hXKek8CvEvY"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=ahlVVSs2b7s)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=ahlVVSs2b7s)   
 
 ## [Керування](../controllers.md)
 

@@ -76,8 +76,8 @@ title: "Dot Collector"
 <iframe src="https://www.youtube.com/embed/5Gej81s40po"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=4igsiM9iNkU)
-- [Відео](https://youtu.be/Ka9fsAtGLBQ)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=4igsiM9iNkU)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/Ka9fsAtGLBQ)   
 
 ## [Керування](../controllers.md)
 

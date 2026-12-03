@@ -34,6 +34,6 @@ title: "Manhole!"
 <iframe src="https://www.youtube.com/embed/TkjbyXoXdAM"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=jUQbccCz9xw)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=jUQbccCz9xw)   
 
 

@@ -56,6 +56,6 @@ title: "Prince of Persia"
 <iframe src="https://www.youtube.com/embed/ZAeNrYgeJs8"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=1WRPB7RdL5Y)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=1WRPB7RdL5Y)   
 
 

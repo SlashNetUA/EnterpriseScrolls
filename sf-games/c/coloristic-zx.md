@@ -65,7 +65,7 @@ title: "Coloristic"
 <iframe src="https://www.youtube.com/embed/-k9EPJOLqxY"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=uZE9hkxlsA8)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=uZE9hkxlsA8)   
 
 ## [Керування](../controllers.md)
 

@@ -86,8 +86,8 @@ Fuss! - це захоплююча гра в жанрі "runner", де ви ке�
 <iframe src="https://www.youtube.com/embed/r2PqC2U0Djg"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=Bs6KTZTwuaE)
-- [Відео](https://youtu.be/hzEbJAvZFVY)
-- [Відео](https://www.youtube.com/watch?v=J_OZETYqgdA)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=Bs6KTZTwuaE)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/hzEbJAvZFVY)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=J_OZETYqgdA)   
 
 

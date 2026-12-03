@@ -83,6 +83,6 @@ H.E.R.O. — це класична гра, спочатку випущена у 
 <iframe src="https://www.youtube.com/embed/JyXqu6oJpSo"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/a9G5b2YzAc0)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/a9G5b2YzAc0)   
 
 

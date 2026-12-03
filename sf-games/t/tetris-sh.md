@@ -34,6 +34,6 @@ Work in progress
 <iframe src="https://www.youtube.com/embed/OVSZ8htMi10"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=k5iCBqQG-dk)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=k5iCBqQG-dk)   
 
 

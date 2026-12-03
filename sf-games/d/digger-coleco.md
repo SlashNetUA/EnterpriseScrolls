@@ -60,8 +60,8 @@ title: "Digger"
 <iframe src="https://www.youtube.com/embed/NdzeQbBKZwY"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=EESasT6nhxc)
-- [Відео](https://www.youtube.com/watch?v=XsocUHBlsjk)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=EESasT6nhxc)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=XsocUHBlsjk)   
 
 ## [Керування](../controllers.md)
 

@@ -42,7 +42,7 @@ title: "Pac-Man Arcade"
 <iframe src="https://www.youtube.com/embed/RZ0gQkF9Xlg"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/2G-SWjlQZO4)
-- [Відео](https://youtu.be/UCczh0WgX1M)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/2G-SWjlQZO4)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/UCczh0WgX1M)   
 
 

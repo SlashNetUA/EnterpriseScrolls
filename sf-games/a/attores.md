@@ -73,6 +73,6 @@ title: "Áttörés"
 <iframe src="https://www.youtube.com/embed/kwbRTt7MhdU"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/JXY87ERP05I)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/JXY87ERP05I)   
 
 

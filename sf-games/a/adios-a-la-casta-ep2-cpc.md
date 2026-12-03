@@ -77,7 +77,7 @@ title: "Adiós a la Casta: Episode 2 - De Buen Rollo"
 <iframe src="https://www.youtube.com/embed/atNI0AMza8k"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/oX1HMN3M3NA)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/oX1HMN3M3NA)   
 
 ## [Керування](../controllers.md)
 

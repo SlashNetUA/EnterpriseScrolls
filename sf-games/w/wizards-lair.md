@@ -54,6 +54,6 @@ title: "Wizard's Lair"
 <iframe src="https://www.youtube.com/embed/Tz09wz3fuSc"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://tv.enterpriseforever.com/lair.mp4)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://tv.enterpriseforever.com/lair.mp4)   
 
 

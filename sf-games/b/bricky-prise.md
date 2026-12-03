@@ -62,6 +62,6 @@ title: "Bricky Prise"
 <iframe src="https://www.youtube.com/embed/-q8d8XWXnyA"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=_LJTwcSTUT8)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=_LJTwcSTUT8)   
 
 

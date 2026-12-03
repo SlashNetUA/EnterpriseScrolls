@@ -59,6 +59,6 @@ Unofficial conversion
 <iframe src="https://www.youtube.com/embed/M4skCaIiPWI"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/1Jv_IkZ-WJc)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/1Jv_IkZ-WJc)   
 
 

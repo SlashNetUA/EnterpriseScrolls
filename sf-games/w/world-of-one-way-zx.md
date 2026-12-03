@@ -63,7 +63,7 @@ title: "A World of One-Way"
 <iframe src="https://www.youtube.com/embed/jHuWgUzaOGY"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=fHxH_TJ2VVY)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=fHxH_TJ2VVY)   
 
 ## [Керування](../controllers.md)
 

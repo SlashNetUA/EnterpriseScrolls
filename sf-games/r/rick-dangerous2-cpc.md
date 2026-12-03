@@ -41,9 +41,9 @@ title: "Rick Dangerous 2"
 <iframe src="https://www.youtube.com/embed/-kq78hVK7L4"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://tv.enterpriseforever.com/rickdng2.mp4)
-- [Відео](https://www.youtube.com/watch?v=BJik88ouyKM)
-- [Відео](https://www.youtube.com/watch?v=dCmTnxYg3vM)
-- [Відео](https://youtu.be/MtEijEMLBlE)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://tv.enterpriseforever.com/rickdng2.mp4)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=BJik88ouyKM)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=dCmTnxYg3vM)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/MtEijEMLBlE)   
 
 

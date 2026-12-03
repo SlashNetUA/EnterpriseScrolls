@@ -43,7 +43,7 @@ title: "R-Type"
 <iframe src="https://www.youtube.com/embed/m1VjO7mUV_s"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/bweTA1xrf3M)
-- [Відео](https://www.youtube.com/watch?v=VeFw0WfG7z8)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/bweTA1xrf3M)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=VeFw0WfG7z8)   
 
 

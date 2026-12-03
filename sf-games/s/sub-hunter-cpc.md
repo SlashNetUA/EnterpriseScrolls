@@ -42,7 +42,7 @@ title: "Sub Hunter"
 <iframe src="https://www.youtube.com/embed/DO-Mx05N5jU"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=cV4XTIZJQy8)
-- [Відео](https://youtu.be/U9uTOJT2NPg)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=cV4XTIZJQy8)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/U9uTOJT2NPg)   
 
 

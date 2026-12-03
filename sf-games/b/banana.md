@@ -74,7 +74,7 @@ title: "Banana"
 <iframe src="https://www.youtube.com/embed/DsvuVHIMsac"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/bweTA1xrf3M)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/bweTA1xrf3M)   
 
 ## [Керування](../controllers.md)
 

@@ -63,8 +63,8 @@ Official release
 <iframe src="https://www.youtube.com/embed/v9Po7Fg_wnM"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://tv.enterpriseforever.com/nodes_of_yesod.mp4)
-- [Відео](https://www.youtube.com/watch?v=ATkbBd-skug)
-- [Відео](https://youtu.be/1Z5h8NLroUA)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://tv.enterpriseforever.com/nodes_of_yesod.mp4)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=ATkbBd-skug)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/1Z5h8NLroUA)   
 
 

@@ -53,7 +53,7 @@ Original Enterprise version
 <iframe src="https://www.youtube.com/embed/8ggu8Q-24Lw"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://tv.enterpriseforever.com/sorcery.mp4)
-- [Відео](https://www.youtube.com/watch?v=WOVfhKK3YYA)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://tv.enterpriseforever.com/sorcery.mp4)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=WOVfhKK3YYA)   
 
 

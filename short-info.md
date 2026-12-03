@@ -6,6 +6,10 @@ title: "Стислий опис платформи Enterprise"
 Країна походження: Англія  
 Компанія-виробник: [Enterprise Computers Ltd](companies/enterprise-computers-ltd.md)  
 
+Анонс: 
+
+- вересень 1983
+
 Початок продаж:
 
 - 64К — 14 грудня 1984

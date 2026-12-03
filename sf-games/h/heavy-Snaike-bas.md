@@ -55,6 +55,6 @@ title: "Heavy Snäike"
 <iframe src="https://www.youtube.com/embed/6h_hyRbsDyc"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/GtWCjrLHjTQ)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/GtWCjrLHjTQ)   
 
 

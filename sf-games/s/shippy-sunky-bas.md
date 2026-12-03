@@ -56,7 +56,7 @@ title: "Shippy Sunky"
 <iframe src="https://www.youtube.com/embed/oPT-dcgIyKY"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=EUiZ8oJpmZA)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=EUiZ8oJpmZA)   
 
 ## [Керування](../controllers.md)
 

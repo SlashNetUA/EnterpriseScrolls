@@ -65,6 +65,6 @@ title: "Bruce Lee"
 <iframe src="https://www.youtube.com/embed/xGL6ICSIPVg"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=397x5LYrjvI)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=397x5LYrjvI)   
 
 

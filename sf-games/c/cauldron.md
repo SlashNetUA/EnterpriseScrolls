@@ -71,8 +71,8 @@ title: "Cauldron"
 <iframe src="https://www.youtube.com/embed/0YqjH5yHiBc"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://tv.enterpriseforever.com/cauldron.mp4)
-- [Відео](https://youtu.be/KURvWzC8uRo)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://tv.enterpriseforever.com/cauldron.mp4)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/KURvWzC8uRo)   
 
 ## [Керування](../controllers.md)
 

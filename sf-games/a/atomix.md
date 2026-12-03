@@ -67,7 +67,7 @@ Atomix — це графічна екшен-гра, яка розвиває ко
 <iframe src="https://www.youtube.com/embed/On4DuonLltU"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=SRgwVIL5zu4)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=SRgwVIL5zu4)   
 
 ## [Керування](../controllers.md)
 

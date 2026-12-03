@@ -57,6 +57,6 @@ title: "Permolift"
 <iframe src="https://www.youtube.com/embed/op3AFiaiZbg"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://tv.enterpriseforever.com/permolift.mp4)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://tv.enterpriseforever.com/permolift.mp4)   
 
 

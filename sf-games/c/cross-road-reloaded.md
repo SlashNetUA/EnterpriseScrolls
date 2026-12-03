@@ -62,6 +62,6 @@ title: "Cross Road. Reloaded"
 <iframe src="https://www.youtube.com/embed/DzcEC5XSijY"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/Wvj36BtRtG4)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/Wvj36BtRtG4)   
 
 

@@ -63,7 +63,7 @@ title: "﻿Turbó-Rudi"
 <iframe src="https://www.youtube.com/embed/ljHolnNBhFk"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/9vDMxo5YxPU)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/9vDMxo5YxPU)   
 
 ## [Керування](../controllers.md)
 

@@ -41,6 +41,6 @@ title: "Rick Dangerous"
 <iframe src="https://www.youtube.com/embed/Ht2TViHpEIY"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/epSvMDbLo00)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/epSvMDbLo00)   
 
 

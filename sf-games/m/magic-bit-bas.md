@@ -50,6 +50,6 @@ title: "Magic Bit"
 <iframe src="https://www.youtube.com/embed/472UXpN0imc"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=AIAhGbhZv_E)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=AIAhGbhZv_E)   
 
 

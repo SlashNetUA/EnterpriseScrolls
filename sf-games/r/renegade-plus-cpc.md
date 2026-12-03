@@ -61,7 +61,7 @@ title: "Renegade Plus"
 <iframe src="https://www.youtube.com/embed/41lj-sVjG0Y"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/eG17tvAVFyg)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/eG17tvAVFyg)   
 
 ## [Керування](../controllers.md)
 

@@ -99,6 +99,6 @@ Grid Trouble – це класичний представник ігрового
 <iframe src="https://www.youtube.com/embed/8YCIYo7pJQA"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/onhU94atj4E)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/onhU94atj4E)   
 
 

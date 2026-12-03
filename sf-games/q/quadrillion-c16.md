@@ -43,6 +43,6 @@ title: "Quadrillion"
 <iframe src="https://www.youtube.com/embed/G6ilhm6qkak"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=sdEocsFrkXo)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=sdEocsFrkXo)   
 
 

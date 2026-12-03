@@ -75,10 +75,10 @@ title: "Batman"
 <iframe src="https://www.youtube.com/embed/B4EQrZSQJEg"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://tv.enterpriseforever.com/batman.mp4)
-- [Відео](https://www.youtube.com/watch?v=xyf3CNXEP68)
-- [Відео](https://youtu.be/mV0Szhtv3h4)
-- [Відео](https://youtu.be/wLaM6ErbLBo)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://tv.enterpriseforever.com/batman.mp4)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=xyf3CNXEP68)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/mV0Szhtv3h4)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/wLaM6ErbLBo)   
 
 ## [Керування](../controllers.md)
 

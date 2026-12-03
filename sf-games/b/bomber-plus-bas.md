@@ -59,8 +59,8 @@ title: "Bomber Plus"
 <iframe src="https://www.youtube.com/embed/C_52WgnS9A0"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=yjx3mSIfgFM)
-- [Відео](https://www.youtube.com/watch?v=D4ELNb24Exk)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=yjx3mSIfgFM)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=D4ELNb24Exk)   
 
 ## [Керування](../controllers.md)
 

@@ -42,6 +42,6 @@ title: "Wolfenstein 2004"
 <iframe src="https://www.youtube.com/embed/OWWBQ7Kfs6c"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/lIZ7TyjeRis)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/lIZ7TyjeRis)   
 
 

@@ -66,6 +66,6 @@ Official Release
 <iframe src="https://www.youtube.com/embed/xApSD6qaNcQ"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=7Hn9XZBBqMU)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=7Hn9XZBBqMU)   
 
 

@@ -42,6 +42,6 @@ title: "Star Sabre"
 <iframe src="https://www.youtube.com/embed/zDyl0546GM0"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=Sy2LwXqHgf0)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=Sy2LwXqHgf0)   
 
 

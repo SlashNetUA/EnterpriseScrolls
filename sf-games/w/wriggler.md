@@ -46,6 +46,6 @@ title: "Wriggler"
 
 ## Відео
 
-- [Відео](https://tv.enterpriseforever.com/wriggler.mp4)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://tv.enterpriseforever.com/wriggler.mp4)   
 
 

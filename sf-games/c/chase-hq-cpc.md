@@ -63,6 +63,6 @@ title: "Chase H.Q."
 <iframe src="https://www.youtube.com/embed/WXCk-lGaKbM"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=pYFbogtHQ2I)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=pYFbogtHQ2I)   
 
 

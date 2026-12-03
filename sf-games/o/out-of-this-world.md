@@ -71,7 +71,7 @@ Official release
 <iframe src="https://www.youtube.com/embed/O1S03qZLLio"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=IlgwIhVMo50)
-- [Відео](https://www.youtube.com/watch?v=aJWVB8_0J-w)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=IlgwIhVMo50)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=aJWVB8_0J-w)   
 
 

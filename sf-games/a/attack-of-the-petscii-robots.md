@@ -78,8 +78,8 @@ title: "Attack of the PETSCII Robots"
 <iframe src="https://www.youtube.com/embed/YiwFXQoexlg"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=t23FI3rXqu4)
-- [Відео](https://www.youtube.com/watch?v=1YZ6bpS2gJc)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=t23FI3rXqu4)   
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=1YZ6bpS2gJc)   
 
 ## [Керування](../controllers.md)
 

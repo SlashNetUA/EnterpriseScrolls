@@ -71,7 +71,7 @@ title: "Nebulus"
 <iframe src="https://www.youtube.com/embed/4h9maFWsC48"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=sRNzvAj20-0)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=sRNzvAj20-0)   
 
 ## [Керування](../controllers.md)
 

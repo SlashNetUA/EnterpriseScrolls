@@ -72,7 +72,7 @@ Amstrad GX4000
 <iframe src="https://www.youtube.com/embed/y9KALur0TNE"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/gxAM5KKV4tM)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/gxAM5KKV4tM)   
 
 ## [Керування](../controllers.md)
 

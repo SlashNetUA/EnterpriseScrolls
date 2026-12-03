@@ -93,7 +93,7 @@ Unofficial version
 <iframe src="https://www.youtube.com/embed/nPTXW1-RhDM"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://www.youtube.com/watch?v=bKFvsY4VzJM)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://www.youtube.com/watch?v=bKFvsY4VzJM)   
 
 
 ## Детальна інформація

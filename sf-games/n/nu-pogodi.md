@@ -71,7 +71,7 @@ title: "Nu, Pogodi!"
 <iframe src="https://www.youtube.com/embed/xQI7g0ZFbuw"  
 style="width:75%; aspect-ratio:16/9;" allowfullscreen></iframe>
 
-- [Відео](https://youtu.be/dX78u3IqiKM)
+![](../../assets/icons/logo-youtube_01.svg) [Відео](https://youtu.be/dX78u3IqiKM)   
 
 ## [Керування](../controllers.md)
 
