@@ -23,12 +23,19 @@ title: "Prince of Persia"
 
 **Жанри:** Платформер, Екшн, Пригодницька
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_prince-of-persia-cpc_01.png" width="24%">
 <img src="screens/scrn_prince-of-persia-cpc_02.png" width="24%">
 <img src="screens/scrn_prince-of-persia-cpc_03.png" width="24%">
 <img src="screens/scrn_prince-of-persia-cpc_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=prince-of-persia&v=prince-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Prince of Persia</a>
 
 
 ## Основна інформація
@@ -47,8 +54,10 @@ title: "Prince of Persia"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Prince_of_Persia.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/prince-of-persia/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=1684)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Prince_of_Persia.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/prince_of_persia.rar)
 
 
 ## Відео

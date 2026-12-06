@@ -18,21 +18,38 @@ title: "Panic Dizzy"
 **ID:** panic-dizzy-zx
 
 
+**Жанри:** Аркада
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_panic-dizzy-zx_01.png" width="24%">
 <img src="screens/scrn_panic-dizzy-zx_02.png" width="24%">
 <img src="screens/scrn_panic-dizzy-zx_03.png" width="24%">
 <img src="screens/scrn_panic-dizzy-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=panic-dizzy" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Panic Dizzy</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1991
 
 
 ## Посилання
 - [Домашня сторінка](https://yolkfolk.com/games/dizzy-panic-original-release/)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Panic_Dizzy.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/panic-dizzy/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9387/ZX-Spectrum/Panic_Dizzy)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Panic_Dizzy.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/panic_dizzy.rar)
 
 

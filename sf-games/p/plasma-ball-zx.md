@@ -18,19 +18,35 @@ title: "Plasma Ball"
 **ID:** plasma-ball-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_plasma-ball-zx_01.png" width="24%">
 <img src="screens/scrn_plasma-ball-zx_02.png" width="24%">
 <img src="screens/scrn_plasma-ball-zx_03.png" width="24%">
 <img src="screens/scrn_plasma-ball-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=plasma-ball" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Plasma Ball</a>
+
 
 ## Основна інформація
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/plasma-ball/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3757/ZX-Spectrum/Plasma_Ball)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Plasma_Ball.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/plasma_ball.rar)
 
 

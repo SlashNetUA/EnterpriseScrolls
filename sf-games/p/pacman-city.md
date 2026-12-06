@@ -20,12 +20,19 @@ title: "PacMan City"
 
 **Жанри:** Логічна, Лабіринт
 
+## Примітка
+
+Homebrew
 
 ## Скріншоти
 <img src="screens/scrn_pacman-city_01.png" width="24%">
 <img src="screens/scrn_pacman-city_02.png" width="24%">
 <img src="screens/scrn_pacman-city_03.png" width="24%">
 <img src="screens/scrn_pacman-city_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=pacman-city" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">PacMan City</a>
 
 
 ## Основна інформація
@@ -36,13 +43,15 @@ title: "PacMan City"
 - **Додаткові теги:** 16-color mode
 ### Розробка
 - **Рік випуску:** 1993
-- **Автор:** Endi
+- **Автор:** Endre Baráth (Endi)
 - **Компанія:** Ork Software
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Pacman_City.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/pacman-city/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Pacman_City.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/pacman_city.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/606) *(Telegram-канал Vibrant Waves)*
 
 

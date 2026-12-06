@@ -18,20 +18,36 @@ title: "Pack Man"
 **ID:** pack-man-tvc
 
 
+**Жанри:** Аркада, Pacman-подібна
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_pack-man-tvc_01.png" width="24%">
 <img src="screens/scrn_pack-man-tvc_02.png" width="24%">
 <img src="screens/scrn_pack-man-tvc_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=packman" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Pack Man</a>
+
 
 ## Основна інформація
+- **Мови:** Угорська
 - **Оригінальна платформа:** Videoton TVC
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+### Розробка
+- **Автор:** Zsolt Csenery, Kornél Kómár
+- **Компанія:** 'á'-Studió, Andromeda Software
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Packman.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/packman/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Packman.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/packman.rar)
 
 

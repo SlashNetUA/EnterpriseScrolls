@@ -18,22 +18,42 @@ title: "Puck Man"
 **ID:** puck-man-tvc
 
 
+**Жанри:** Аркада, Pacman-подібна
+
+## Примітка
+
+Homebrew
+
 ## Скріншоти
 <img src="screens/scrn_puck-man-tvc_01.png" width="24%">
 <img src="screens/scrn_puck-man-tvc_02.png" width="24%">
 <img src="screens/scrn_puck-man-tvc_03.png" width="24%">
 <img src="screens/scrn_puck-man-tvc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=puckman&v=puckmanx" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Puck Man (XMas edition)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=puckman&v=puckman" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Puck Man</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Videoton TVC
+### Геймплей
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1980, 2020, 2022
+- **Автор:** Iwatani Toru, Tamás Major, Mihály Sáránszki
+- **Компанія:** Doberdo Brothers
 
 
 ## Посилання
 - [Домашня сторінка](https://www.doberdobrothers.hu/?page_id=3464)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Puckman.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/puckman/)
 - [Завантажити](http://doberdobrothers.hu/ep128_files/puckman_ep128.rar)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Puckman.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/puckman.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/245) *(Telegram-канал Vibrant Waves)*
 
 

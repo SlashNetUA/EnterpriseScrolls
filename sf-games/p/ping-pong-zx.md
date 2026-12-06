@@ -22,20 +22,38 @@ title: "Ping Pong"
 **ID:** ping-pong-zx
 
 
+**Жанри:** Спортивна, Tennis
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_ping-pong-zx_01.png" width="24%">
 <img src="screens/scrn_ping-pong-zx_02.png" width="24%">
 <img src="screens/scrn_ping-pong-zx_03.png" width="24%">
 <img src="screens/scrn_ping-pong-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=ping-pong" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Ping Pong</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player, 2 players (versus)
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Ping-Pong.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/ping-pong/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3722/ZX-Spectrum/Ping_Pong)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/PingPong.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/pingpong.rar)
 
 

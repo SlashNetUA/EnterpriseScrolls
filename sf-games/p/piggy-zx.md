@@ -18,19 +18,39 @@ title: "Piggy"
 **ID:** piggy-zx
 
 
+**Жанри:** Аркада, Лабіринт
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_piggy-zx_01.png" width="24%">
 <img src="screens/scrn_piggy-zx_02.png" width="24%">
 <img src="screens/scrn_piggy-zx_03.png" width="24%">
+<img src="screens/scrn_piggy-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=piggy" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Piggy</a>
 
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Керування:** Keyboard, External Joy 1, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Piggy.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/piggy/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3708/ZX-Spectrum/Piggy)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Piggy.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/piggy.rar)
 
 

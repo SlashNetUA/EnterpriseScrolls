@@ -21,20 +21,37 @@ title: "Puffy's Saga"
 **ID:** puffys-saga-zx
 
 
+**Жанри:** Лабіринт, Аркада
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_puffys-saga-zx_01.png" width="24%">
 <img src="screens/scrn_puffys-saga-zx_02.png" width="24%">
 <img src="screens/scrn_puffys-saga-zx_03.png" width="24%">
 <img src="screens/scrn_puffys-saga-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=puffys-saga" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Puffy's Saga</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/puffys-saga/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3931/ZX-Spectrum/Puffys_Saga)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Puffys_Saga.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/puffys_saga.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/986) *(Telegram-канал Vibrant Waves)*
 
 

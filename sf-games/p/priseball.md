@@ -18,19 +18,39 @@ title: "Prise-ball"
 **ID:** priseball
 
 
+**Жанри:** Аркада, Pong-like
+
+## Примітка
+
+Homebrew
+
 ## Скріншоти
 <img src="screens/scrn_priseball_01.png" width="24%">
 <img src="screens/scrn_priseball_02.png" width="24%">
 <img src="screens/scrn_priseball_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=prise-ball" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Prise-ball</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy
+- **Кількість гравців:** 2 players (versus)
+- **Додаткові теги:** 2-color mode
+### Розробка
+- **Рік випуску:** 1989
+- **Автор:** Csaba Csikós, Tamas Kosary
+- **Компанія:** BAMSOFT Studio
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Prise-Ball.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/prise-ball/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Prise-Ball.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/prise-ball.rar)
 
 

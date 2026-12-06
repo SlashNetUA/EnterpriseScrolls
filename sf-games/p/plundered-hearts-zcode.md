@@ -27,9 +27,14 @@ title: "Plundered Hearts"
 <img src="screens/scrn_plundered-hearts-zcode_03.png" width="24%">
 <img src="screens/scrn_plundered-hearts-zcode_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=plundered-hearts" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Plundered Hearts</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Multiplatform
 ### Загальні системні вимоги
 - **Апаратні:** EXDOS
 - **Програмні:** IS-DOS
@@ -43,7 +48,9 @@ title: "Plundered Hearts"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/plundered-hearts/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id,407/Plundered+Hearts.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Plundered_Hearts.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/plundered_hearts.rar)
 
 

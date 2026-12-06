@@ -63,6 +63,7 @@
 - △ [Hopeless Game](hopeless-game.md)
 - △ [HOPMAN](hopman.md)
 - △ [Horace & the Spiders](horace-and-the-spiders-zx.md)
+- △ [Horror](horror.md)
 - 🅩 [The Horror of Goldmine City](horror-of-goldmine-city-zcode.md)
 - 𝔹 [﻿A hős lovag](hos-lovag-bas.md)
 - △ [HotShot](hotshot-zx.md)

@@ -14,7 +14,7 @@
 - △ [Kamikaze](kamikaze-zx.md)
 - 𝔹 [Kanyargo](kanyargo-bas.md)
 - 𝔹 [Kaparós Huszonegy](kaparos-huszonegy-bas.md)
-- 𝔹 [﻿Kapcsolók](kapcsolok-bas.md)
+- 𝔹 [Kapcsolók](kapcsolok-bas.md)
 - 𝔹 [Kapdosás](kapdosas-bas.md)
 - 𝔹 [Kapdosó](kapdoso-bas.md)
 - △ [Karambol](karambol.md)

@@ -34,6 +34,10 @@
 
 - 𝔹 [Pong](p/pong-bas.md)
 
+# S
+
+- △ [Super Mario Bros.](s/super-mario-bros.md)
+
 # W
 
 - △ [Wolf 3D](w/wolf-3d.md)

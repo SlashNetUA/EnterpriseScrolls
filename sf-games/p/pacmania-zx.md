@@ -18,21 +18,38 @@ title: "Pac-Mania"
 **ID:** pacmania-zx
 
 
+**Жанри:** Аркада, Pacman-подібна
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_pacmania-zx_01.png" width="24%">
 <img src="screens/scrn_pacmania-zx_02.png" width="24%">
 <img src="screens/scrn_pacmania-zx_03.png" width="24%">
 <img src="screens/scrn_pacmania-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=pacmania" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Pac-Mania</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/PacMania.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/pacmania/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3583/ZX-Spectrum/Pac-Mania)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Pacmania.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/pacmania.rar)
 
 
 ## Відео

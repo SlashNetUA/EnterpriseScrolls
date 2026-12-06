@@ -18,19 +18,37 @@ title: "Pick 'n' Pile"
 **ID:** pick-n-pile-zx
 
 
+**Жанри:** Логічна
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_pick-n-pile-zx_01.png" width="24%">
 <img src="screens/scrn_pick-n-pile-zx_02.png" width="24%">
 <img src="screens/scrn_pick-n-pile-zx_03.png" width="24%">
 <img src="screens/scrn_pick-n-pile-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=pick-n-pile&v=attus" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Pick 'n' Pile (Attus)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=pick-n-pile" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Pick 'n' Pile</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/pick-n-pile/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3699/ZX-Spectrum/Pick_n_Pile)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Pick_n_Pile.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/pick_n_pile.rar)
 
 

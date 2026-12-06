@@ -18,20 +18,42 @@ title: "Pacman"
 **ID:** pacman-bas
 
 
+**Жанри:** Аркада, Pacman-подібна
+
+## Примітка
+
+Homebrew
+
 ## Скріншоти
 <img src="screens/scrn_pacman-bas_01.png" width="24%">
 <img src="screens/scrn_pacman-bas_02.png" width="24%">
 <img src="screens/scrn_pacman-bas_03.png" width="24%">
 <img src="screens/scrn_pacman-bas_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=pacman&v=pacman" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Pacman</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+- **Програмні:** IS-Basic
+### Геймплей
+- **Керування:** Internal Joy, External Joy 1, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Text40 mode
+### Розробка
+- **Рік випуску:** 1986
+- **Компанія:** BoxSoft
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Pacman.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/pacman/#pacman-enterprise)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Pacman.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/pacman.rar)
 
 

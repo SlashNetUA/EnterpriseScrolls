@@ -14,16 +14,15 @@ title: "Skool Daze"
 
 # Skool Daze
 
-**Альтернативні назви:**
- - La Squola
-
 
 **ID:** skool-daze-zx
 
 
+**Жанри:** Аркада, Пригодницька
+
 ## Примітка
 
-aka "Suli-Buli"
+aka "Suli-Buli" / "La Squola"
 
 ## Скріншоти
 <img src="screens/scrn_skool-daze-zx_01.png" width="24%">
@@ -32,7 +31,12 @@ aka "Suli-Buli"
 
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1984
 
 
 ## Посилання

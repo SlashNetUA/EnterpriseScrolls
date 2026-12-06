@@ -242,6 +242,7 @@
 - △ [Super Hero](super-hero-cpc.md)
 - △ [Super Hero](super-hero-zx.md)
 - 𝔹 [Super-Hiper](super-hiper-bas.md)
+- △ [Super Mario Bros.](super-mario-bros.md)
 - △ [Super Monaco GP](super-monaco-gp-zx.md)
 - △ [Super Pipeline II](super-pipeline2.md)
 - △ [Super Pipeline II](super-pipeline2-zx.md)

@@ -18,22 +18,43 @@ title: "Pac-Man Arcade"
 **ID:** pacman-arcade
 
 
+**Жанри:** Аркада, Pacman-подібна
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_pacman-arcade_01.png" width="24%">
 <img src="screens/scrn_pacman-arcade_02.png" width="24%">
 <img src="screens/scrn_pacman-arcade_03.png" width="24%">
 <img src="screens/scrn_pacman-arcade_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=pacman&v=cpc" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Pac-Man Arcade</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Загальні системні вимоги
+- **Апаратні:** EP128
+### Геймплей
+- **Керування:** Internal Joy, External Joy 1, External Joy 2
+- **Кількість гравців:** 1 player, 2 players (alternate)
+- **Додаткові теги:** 4-color mode
+### Розробка
+- **Рік випуску:** 1980, 2012
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Pacman_CPC.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/pacman/#pacman-amstrad-cpc)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/enterprise-devcompo-1-37/conversion-pacman/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=7270)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Pacman_CPC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/pacman_cpc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/602) *(Telegram-канал Vibrant Waves)*
 
 

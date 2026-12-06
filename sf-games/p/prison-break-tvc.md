@@ -30,6 +30,10 @@ title: "Prison Break"
 <img src="screens/scrn_prison-break-tvc_03.png" width="24%">
 <img src="screens/scrn_prison-break-tvc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=prison-break" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Prison Break</a>
+
 
 ## Опис
 
@@ -48,15 +52,17 @@ title: "Prison Break"
 - **Додаткові теги:** 16-color mode, DevTool
 ### Розробка
 - **Рік випуску:** 2023
-- **Автор:** Kis Róbert
+- **Автор:** Róbert Kis (AnyStone)
 - **Компанія:** AnyStone games
 
 
 ## Посилання
 - [Домашня сторінка](https://anystone.games/?lang=en&platform=Enterprise+128#en/game-prisonbreak-ep)
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Ep_Games/Leiras/Prison_Break.htm)
-- [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Prison_Break.rar)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/prison-break/)
 - [Завантажити](https://downloads.anystone.games/prisonbreak-enterprise-com)
+- [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Prison_Break.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/prison_break.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/769) *(Telegram-канал Vibrant Waves)*
 
 

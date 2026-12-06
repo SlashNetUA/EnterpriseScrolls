@@ -43,6 +43,6 @@ title: "MyChess"
 
 
 ## Посилання
-- [Домашня сторінка](http://www.z80.eu/blog/index.php?entry=entry180914-120000)
+- [Домашня сторінка](https://web.archive.org/web/20250206183850/http://z80.eu/blog/index.php?entry=entry180914-120000)
 
 

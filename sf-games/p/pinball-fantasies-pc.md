@@ -30,6 +30,10 @@ title: "Pinball Fantasies"
 <img src="screens/scrn_pinball-fantasies-pc_03.png" width="24%">
 <img src="screens/scrn_pinball-fantasies-pc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=pinball-fantasies&v=fantasies" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Pinball Fantasies</a>
+
 
 ## Опис
 
@@ -53,7 +57,9 @@ title: "Pinball Fantasies"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Ep_Games/Leiras/Pinball_Fantasies.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/pinball-fantasies/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/jatekok/pinball-fantasies)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/pinball_fantasies_tape.zip)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Pinball_Fantasies.rar)
 - [Завантажити](https://programs.enterpriseforever.com/downloads/fantasies.zip)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1241) *(Telegram-канал Vibrant Waves)*

@@ -231,6 +231,8 @@
 - 🅩 [Moonmist](m/moonmist-zcode.md)
 - 🅩 [Morgan Tyler #1: Eclipse](m/morgan-tyler1-eclipse-zcode.md)
 - 🅩 [Morgan Tyler #2: The Cursed Planet](m/morgan-tyler2-cursed-planet-zcode.md)
+- 🅩 [Morgan Tyler #3: Plague on the Discovery](m/morgan-tyler3-plague-on-the-discovery-zcode.md)
+- 🅩 [Morgan Tyler #4: Shipwreck on Guyoth IV](m/morgan-tyler4-shipwreck-on-guyoth4-zcode.md)
 - 🅩 [Morris](m/morris-zcode.md)
 - 🅸 [MSCP](m/mscp-isdos.md)
 - 🅩 [Muse: An Autumn Romance](m/muse-an-autumn-romance-zcode.md)

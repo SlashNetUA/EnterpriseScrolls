@@ -30,6 +30,10 @@ title: "Pinball Dreams"
 <img src="screens/scrn_pinball-dreams-cpc_03.png" width="24%">
 <img src="screens/scrn_pinball-dreams-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=pinball-dreams" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Pinball Dreams</a>
+
 
 ## Опис
 
@@ -54,10 +58,12 @@ title: "Pinball Dreams"
 ## Посилання
 - [Домашня сторінка](https://anystone.games/?lang=en#en/game-pinballdreams-ep)
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Ep_Games/Leiras/Pinball_Dreams.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/pinball-dreams/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=16736)
 - [Завантажити](https://downloads.anystone.games/pinball-dreams-ep-wav)
 - [Завантажити](https://downloads.anystone.games/pinball-dreams-ep)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Pinball_Dreams.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/pinball_dreams.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1237) *(Telegram-канал Vibrant Waves)*
 
 

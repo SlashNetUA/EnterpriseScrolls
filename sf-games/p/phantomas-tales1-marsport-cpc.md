@@ -18,22 +18,41 @@ title: "Phantomas Tales #1: Marsport"
 **ID:** phantomas-tales1-marsport-cpc
 
 
+**Жанри:** Аркада, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_phantomas-tales1-marsport-cpc_01.png" width="24%">
 <img src="screens/scrn_phantomas-tales1-marsport-cpc_02.png" width="24%">
 <img src="screens/scrn_phantomas-tales1-marsport-cpc_03.png" width="24%">
 <img src="screens/scrn_phantomas-tales1-marsport-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=phantomas-tales-1-marsport" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Phantomas Tales #1: Marsport</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 2009
+- **Компанія:** The Mojon Twins
 
 
 ## Посилання
 - [Домашня сторінка](https://www.mojontwins.com/juegos_mojonos/phantomas-tales-1-marsport/)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/phantomas-tales-1-marsport/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/cpc-rl/cpc/msg22095/#msg22095)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=3906)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Phantomas_Tales-1_Marsport.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/phantomas_tales-1_marsport.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/623) *(Telegram-канал Vibrant Waves)*
 
 

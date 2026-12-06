@@ -18,20 +18,40 @@ title: "Popeye"
 **ID:** popeye-zx
 
 
+**Жанри:** Аркада, Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_popeye-zx_01.png" width="24%">
 <img src="screens/scrn_popeye-zx_02.png" width="24%">
 <img src="screens/scrn_popeye-zx_03.png" width="24%">
 <img src="screens/scrn_popeye-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=popeye&v=popeye-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Popeye (v1 - TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=popeye&v=popeye-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Popeye (v1)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=popeye&v=attus" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Popeye (v2)</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1985
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Popeye.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/popeye/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3830/ZX-Spectrum/Popeye)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Popeye.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/popeye.rar)
 
 

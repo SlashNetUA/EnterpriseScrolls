@@ -18,20 +18,37 @@ title: "Purple Saturn Day"
 **ID:** purple-saturn-day-zx
 
 
+**Жанри:** Екшн, від першої особи
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_purple-saturn-day-zx_01.png" width="24%">
 <img src="screens/scrn_purple-saturn-day-zx_02.png" width="24%">
 <img src="screens/scrn_purple-saturn-day-zx_03.png" width="24%">
 <img src="screens/scrn_purple-saturn-day-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=purple-saturn-day" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Purple Saturn Day</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Purple_Saturn_Day.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/purple-saturn-day/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3942/ZX-Spectrum/Purple_Saturn_Day)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Purple_Saturn_Day.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/purple_saturn_day.rar)
 
 

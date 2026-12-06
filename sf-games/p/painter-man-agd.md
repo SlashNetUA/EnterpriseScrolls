@@ -30,6 +30,10 @@ title: "Painter Man!!"
 <img src="screens/scrn_painter-man-agd_03.png" width="24%">
 <img src="screens/scrn_painter-man-agd_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=painter-man" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Painter Man!!</a>
+
 
 ## Опис
 
@@ -65,8 +69,10 @@ title: "Painter Man!!"
 ## Посилання
 - [Домашня сторінка](https://ktbproductions.itch.io/enterprise-games)
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Painter_Man.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/painter-man/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/44267/ZX-Spectrum/Painter_Man)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Painter_Man.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/painter_man.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/911) *(Telegram-канал Vibrant Waves)*
 
 

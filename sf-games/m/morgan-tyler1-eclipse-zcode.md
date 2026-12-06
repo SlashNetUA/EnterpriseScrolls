@@ -50,8 +50,8 @@ title: "Morgan Tyler #1: Eclipse"
 >   
 > - Morgan Tyler #1: Eclipse (ця гра)  
 > - Morgan Tyler #2: The Cursed Planet  
-> - Morgan Tyler #3: Star Plague (незабаром)  
-> - Morgan Tyler #4: Shipwreck on Guyoth IV (незабаром)  
+> - Morgan Tyler #3: Star Plague  
+> - Morgan Tyler #4: Shipwreck on Guyoth IV  
 > - Morgan Tyler #5: Street Trooper (незабаром)
 
 

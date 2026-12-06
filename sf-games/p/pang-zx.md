@@ -18,20 +18,37 @@ title: "Pang"
 **ID:** pang-zx
 
 
+**Жанри:** Аркада, Pang-like
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_pang-zx_01.png" width="24%">
 <img src="screens/scrn_pang-zx_02.png" width="24%">
 <img src="screens/scrn_pang-zx_03.png" width="24%">
 <img src="screens/scrn_pang-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=pang" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Pang</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Pang.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/pang/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3593/ZX-Spectrum/Pang)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Pang.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/pang.rar)
 
 

@@ -18,19 +18,36 @@ title: "Psycho Soldier"
 **ID:** psycho-soldier-zx
 
 
+**Жанри:** Екшн, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_psycho-soldier-zx_01.png" width="24%">
 <img src="screens/scrn_psycho-soldier-zx_02.png" width="24%">
 <img src="screens/scrn_psycho-soldier-zx_03.png" width="24%">
 <img src="screens/scrn_psycho-soldier-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=psycho-soldier" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Psycho Soldier</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/psycho-soldier/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3922/ZX-Spectrum/Psycho_Soldier)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Psycho_Soldier.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/psycho_soldier.rar)
 
 

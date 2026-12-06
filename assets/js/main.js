@@ -4,7 +4,12 @@
   const images = document.querySelectorAll('img');
   images.forEach(img => {
     if (img.closest('a')) return;
-    if (img.src.includes('/icons/') || img.src.startsWith('icons/')) return;
+//    if (img.src.includes('/icons/') || img.src.startsWith('icons/')) return;
+    if (
+      img.src.includes('/icons/') ||
+      img.src.startsWith('icons/') ||
+      img.src.includes('dummyimage.com')
+    ) return;
 
     const link = document.createElement('a');
     link.href = img.src;

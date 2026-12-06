@@ -2,17 +2,21 @@
     <img src="hardware/pics-ep/title-ep.jpg" width="75%">
 </div>
 
-[Ознайомча інформація про платформу](short-info.md)  
-[Емуляція](emulators/emulators.md)  
-[Ігри](sf-games/games.md)  
-[Демки](sf-demos/demos.md)  
-[Програмне забезпечення](software/soft.md)  
-[Апаратне забезпечення](hardware/hard.md)  
-[Програми та утіліти для ПК](software-pc/soft-pc-main.md)  
-[Програмування та технічна інформація по системі](programming/programming.md)  
-[Преса](press/press.md)  
-[History](history/history.md)  
-[Посилання](links.md)
+ℹ [Ознайомча інформація про платформу](short-info.md)  
+
+🕹 [Ігри](sf-games/games.md)  
+🎆 [Демки](sf-demos/demos.md)  
+🗃 [Програмне забезпечення](software/soft.md)  
+
+💻 [Апаратне забезпечення](hardware/hard.md)  
+
+🧤 [Емуляція](emulators/emulators.md)  
+🧰 [Програми та утіліти для ПК](software-pc/soft-pc-main.md)  
+
+🧱 [Програмування та технічна інформація по системі](programming/programming.md)  
+📰 [Преса](press/press.md)  
+🏛 [History](history/history.md)  
+🌍 [Посилання](links.md)
 
 ----
 
