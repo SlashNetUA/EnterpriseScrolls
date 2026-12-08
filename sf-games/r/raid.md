@@ -21,23 +21,42 @@ title: "Raid"
 **ID:** raid
 
 
+**Жанри:** Аркада, Екшн
+
+## Примітка
+
+Official release
+
 ## Скріншоти
 <img src="screens/scrn_raid_01.png" width="24%">
 <img src="screens/scrn_raid_02.png" width="24%">
 <img src="screens/scrn_raid_03.png" width="24%">
 <img src="screens/scrn_raid_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=raid-over-moscow&v=trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Raid (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=raid-over-moscow" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Raid</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1985
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Raid_over_Moscow.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/raid-over-moscow/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3997/ZX-Spectrum/Raid_over_Moscow)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Raid_over_Moscow.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/raid_over_moscow.rar)
 
 
 ## Відео

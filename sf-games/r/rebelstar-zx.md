@@ -18,24 +18,41 @@ title: "Rebelstar"
 **ID:** rebelstar-zx
 
 
+**Жанри:** Стратегія
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_rebelstar-zx_01.png" width="24%">
 <img src="screens/scrn_rebelstar-zx_02.png" width="24%">
 <img src="screens/scrn_rebelstar-zx_03.png" width="24%">
 <img src="screens/scrn_rebelstar-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=rebelstar" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rebelstar</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
 ### Геймплей
 - **Керування:** Keyboard
+- **Кількість гравців:** 1 player, 2 players (versus)
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Rebelstar.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/rebelstar/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4058/ZX-Spectrum/Rebelstar)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rebelstar.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/rebelstar.rar)
 
 

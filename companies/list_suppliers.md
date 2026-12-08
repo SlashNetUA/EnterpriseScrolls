@@ -5,6 +5,8 @@ title: Постачальники
 
 [ami](ami.md)
 
+[cpec](cpec.md)
+
 [elec-and-eltek](elec-and-eltek.md)
 
 [opc-manufacturing-ltd](opc-manufacturing-ltd.md)
@@ -25,4 +27,4 @@ title: Постачальники
 
 [welwyn-electronics-ltd](welwyn-electronics-ltd.md)
 
-
+[t-k-wang-associates](t-k-wang-associates.md)

@@ -21,20 +21,39 @@ title: "Questprobe featuring the Human Torch and the Thing"
 **ID:** questprobe3-the-human-torch-and-the-thing-zx
 
 
+**Жанри:** Текстова пригода
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_questprobe3-the-human-torch-and-the-thing-zx_01.png" width="24%">
 <img src="screens/scrn_questprobe3-the-human-torch-and-the-thing-zx_02.png" width="24%">
 <img src="screens/scrn_questprobe3-the-human-torch-and-the-thing-zx_03.png" width="24%">
 <img src="screens/scrn_questprobe3-the-human-torch-and-the-thing-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=questprobe-3-human-torch-and-the-thing" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Questprobe featuring the Human Torch and the Thing</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Керування:** Keyboard
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1985
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/questprobe-3-human-torch-and-the-thing/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/6856/ZX-Spectrum/Fantastic_Four-Part_One)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id%2C198/Questprobe+Featuring+the+Human+Torch+and+the+Thing.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Human_Torch_and_the_Thing.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/human_torch_and_the_thing.rar)
 
 

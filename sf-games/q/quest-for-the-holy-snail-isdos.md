@@ -27,6 +27,10 @@ title: "The Quest for the Holy Snail"
 <img src="screens/scrn_quest-for-the-holy-snail-isdos_03.png" width="24%">
 <img src="screens/scrn_quest-for-the-holy-snail-isdos_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=the-quest-for-the-holy-snail" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">The Quest for the Holy Snail</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
@@ -44,7 +48,9 @@ title: "The Quest for the Holy Snail"
 
 ## Посилання
 - [Домашня сторінка](http://8bitag.com/games/quest-snail.html)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/the-quest-for-the-holy-snail/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id%2C1155/Quest+For+the+Holy+Snail%2C+The.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Quest_for_the_Holy_Snail.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/quest_for_the_holy_snail.rar)
 
 

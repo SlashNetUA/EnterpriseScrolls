@@ -1,5 +1,5 @@
 ---
-title: "﻿Rendező Pályaudvar"
+title: "Rendező Pályaudvar"
 ---
 
 ﻿[0-9](../0/games-0.md) - [A](../a/games-a.md) - [B](../b/games-b.md) - [C](../c/games-c.md) - [D](../d/games-d.md) - [E](../e/games-e.md) - [F](../f/games-f.md) - [G](../g/games-g.md) - [H](../h/games-h.md) - [I](../i/games-i.md) - [J](../j/games-j.md) - [K](../k/games-k.md) - [L](../l/games-l.md) - [M](../m/games-m.md) - [N](../n/games-n.md) - [O](../o/games-o.md) - [P](../p/games-p.md) - [Q](../q/games-q.md) - [R](../r/games-r.md) - [S](../s/games-s.md) - [T](../t/games-t.md) - [U](../u/games-u.md) - [V](../v/games-v.md) - [W](../w/games-w.md) - [X](../x/games-x.md) - [Y](../y/games-y.md) - [Z](../z/games-z.md)
@@ -12,11 +12,17 @@ title: "﻿Rendező Pályaudvar"
 
 ----------
 
-# ﻿Rendező Pályaudvar
+# Rendező Pályaudvar
 
 
 **ID:** rendezo-palyaudvar
 
+
+**Жанри:** Логічна
+
+## Примітка
+
+Homebrew
 
 ## Скріншоти
 <img src="screens/scrn_rendezo-palyaudvar_01.png" width="24%">
@@ -24,9 +30,28 @@ title: "﻿Rendező Pályaudvar"
 <img src="screens/scrn_rendezo-palyaudvar_03.png" width="24%">
 <img src="screens/scrn_rendezo-palyaudvar_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=rendezo-palyaudvar" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rendező Pályaudvar</a>
+
+
+## Основна інформація
+- **Мови:** Угорська
+- **Оригінальна платформа:** Enterprise
+### Загальні системні вимоги
+- **Апаратні:** EP64, EP128
+### Геймплей
+- **Керування:** Internal Joy
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 4-color mode
+### Розробка
+- **Рік випуску:** 19xx
+
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Rendezo_Palyaudvar.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/rendezo-palyaudvar/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rendezo_Palyaudvar.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/rendezo_palyaudvar.rar)
 
 

@@ -31,6 +31,12 @@ title: "Renegade"
 <img src="screens/scrn_renegade-zx_03.png" width="24%">
 <img src="screens/scrn_renegade-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=renegade&v=renegade-128k" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Renegade (128)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=renegade&v=renegade-48k-renegade-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Renegade (48 TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=renegade&v=renegade-48k-renegade-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Renegade (48)</a>
+
 
 ## Опис
 
@@ -59,8 +65,10 @@ title: "Renegade"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Renegade.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/renegade/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4082/ZX-Spectrum/Renegade)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Renegade.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/renegade.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/21) *(Telegram-канал Vibrant Waves)*
 
 

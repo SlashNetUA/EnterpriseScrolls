@@ -51,7 +51,7 @@ A program is a set of instructions which tells the computer what to do. There's 
 If you want to, you can re-start the program by typing in [CONTINUE](commands/man_cs-continue.md) and pressing '**Enter**'. Even better, press the key marked '**Shift**' and at the same time press the function key numbered **1** (you used this to [RUN](commands/man_cs-run.md) the program). The program will then resume from the point at which you stopped it.
 
 On the other hand, if you're bored with this you can add to it. Type in the line below.
-```
+```BASIC
 135 SET PALETTE RND (256), RND (256), RND (256), RND (256)
 ```
  

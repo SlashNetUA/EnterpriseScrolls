@@ -31,6 +31,10 @@ title: "Race Ace"
 <img src="screens/scrn_race-ace_03.png" width="24%">
 <img src="screens/scrn_race-ace_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=race-ace" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Race Ace</a>
+
 
 ## Опис
 
@@ -54,7 +58,9 @@ title: "Race Ace"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Race_Ace.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/race-ace/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Race_Ace.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/race_ace.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1177) *(Telegram-канал Vibrant Waves)*
 
 

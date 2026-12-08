@@ -51,6 +51,7 @@
 - △ [Phantomas 2](phantomas2-zx.md)
 - 🅩 [Pharaoh](pharaoh-zcode.md)
 - 𝔹 [Pharaoh's Curse](pharaohs-curse-bas.md)
+- △ [Pheenix](pheenix-zx.md)
 - △ [Phileas Fogg's Balloon Battles](phileas-foggs-balloon-battles-zx.md)
 - 🅸 [Phoenix](phoenix-isdos.md)
 - 🅩 [Photopia](photopia-zcode.md)

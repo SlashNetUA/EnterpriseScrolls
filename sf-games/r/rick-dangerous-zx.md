@@ -18,19 +18,39 @@ title: "Rick Dangerous"
 **ID:** rick-dangerous-zx
 
 
+**Жанри:** Аркада, Екшн, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_rick-dangerous-zx_01.png" width="24%">
 <img src="screens/scrn_rick-dangerous-zx_02.png" width="24%">
 <img src="screens/scrn_rick-dangerous-zx_03.png" width="24%">
+<img src="screens/scrn_rick-dangerous-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=rick-dangerous&v=rick-dangerous-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rick Dangerous (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=rick-dangerous&v=rick-dangerous" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rick Dangerous</a>
 
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Rick_Dangerous.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/rick-dangerous/#rick-dangerous-zx-spectrum)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4135/ZX-Spectrum/Rick_Dangerous)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rick_Dangerous.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/rick_dangerous.rar)
 
 

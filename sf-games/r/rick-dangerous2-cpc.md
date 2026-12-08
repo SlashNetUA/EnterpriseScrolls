@@ -18,21 +18,39 @@ title: "Rick Dangerous 2"
 **ID:** rick-dangerous2-cpc
 
 
+**Жанри:** Аркада, Екшн, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_rick-dangerous2-cpc_01.png" width="24%">
 <img src="screens/scrn_rick-dangerous2-cpc_02.png" width="24%">
 <img src="screens/scrn_rick-dangerous2-cpc_03.png" width="24%">
 <img src="screens/scrn_rick-dangerous2-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=rick-dangerous-ii&v=rick-dangerous-2-cpc" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rick Dangerous 2</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Rick_Dangerous_2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/rick-dangerous-ii/#rick-dangerous-ii-amstrad-cpc)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=1799)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rick_Dangerous_2_CPC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/rick_dangerous_2_cpc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/647) *(Telegram-канал Vibrant Waves)*
 
 

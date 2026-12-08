@@ -18,6 +18,8 @@ title: "Renegade Plus"
 **ID:** renegade-plus-cpc
 
 
+**Жанри:** Екшн, Beat em Up
+
 ## Примітка
 
 ℹ Сучасна схвалена конверсія з вихідного коду для платформи Amstrad CPC.   
@@ -28,6 +30,10 @@ title: "Renegade Plus"
 <img src="screens/scrn_renegade-plus-cpc_02.png" width="24%">
 <img src="screens/scrn_renegade-plus-cpc_03.png" width="24%">
 <img src="screens/scrn_renegade-plus-cpc_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=renegade&v=plus" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Renegade Plus</a>
 
 
 ## Опис
@@ -42,17 +48,27 @@ title: "Renegade Plus"
 
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Загальні системні вимоги
+- **Апаратні:** EP128
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1987, 2020
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/renegade/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/cpc-r337l/renegade/)
 - [Інформація про оригінальну версію](www.cpcwiki.eu/forum/games/renegade-reloaded/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=146)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Renegade_Plus.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/renegade_plus.rar)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Renegade_CPC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/renegade_cpc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/15) *(Telegram-канал Vibrant Waves)*
 
 

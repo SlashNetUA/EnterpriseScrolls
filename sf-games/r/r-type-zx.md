@@ -18,21 +18,40 @@ title: "R-Type"
 **ID:** r-type-zx
 
 
+**Жанри:** Екшн, Шутем-ап
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_r-type-zx_01.png" width="24%">
 <img src="screens/scrn_r-type-zx_02.png" width="24%">
 <img src="screens/scrn_r-type-zx_03.png" width="24%">
 <img src="screens/scrn_r-type-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=r-type&v=r-type-rtype-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">R-Type (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=r-type&v=r-type-rtype-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">R-Type</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/R-Type.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/r-type/#r-type-zx-spectrum)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4256/ZX-Spectrum/R-Type)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/R-Type.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/r-type.rar)
 
 
 ## Відео

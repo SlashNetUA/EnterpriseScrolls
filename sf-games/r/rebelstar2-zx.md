@@ -21,11 +21,21 @@ title: "Rebelstar 2"
 **ID:** rebelstar2-zx
 
 
+**Жанри:** Стратегія
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_rebelstar2-zx_01.png" width="24%">
 <img src="screens/scrn_rebelstar2-zx_02.png" width="24%">
 <img src="screens/scrn_rebelstar2-zx_03.png" width="24%">
 <img src="screens/scrn_rebelstar2-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=rebelstar-2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rebelstar 2</a>
 
 
 ## Основна інформація
@@ -35,12 +45,17 @@ title: "Rebelstar 2"
 - **Апаратні:** EP64, EP128
 ### Геймплей
 - **Керування:** Keyboard
-- **Кількість гравців:** 1 player, 2 players (alternate)
+- **Кількість гравців:** 1 player, 2 players (versus)
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Rebelstar2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/rebelstar-2/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4061/ZX-Spectrum/Rebelstar_2)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rebelstar2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/rebelstar2.rar)
 
 

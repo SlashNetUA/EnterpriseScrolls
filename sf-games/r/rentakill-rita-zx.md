@@ -18,14 +18,23 @@ title: "Rentakill Rita"
 **ID:** rentakill-rita-zx
 
 
-**Жанри:** Аркада, Платформер, Лабіринт, Ізометрична
+**Жанри:** Аркада, Платформер, Лабіринт
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_rentakill-rita-zx_01.png" width="24%">
 <img src="screens/scrn_rentakill-rita-zx_02.png" width="24%">
 <img src="screens/scrn_rentakill-rita-zx_03.png" width="24%">
 <img src="screens/scrn_rentakill-rita-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=renta-kill-rita&v=coloured" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rentakill Rita (4-colour)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=renta-kill-rita&v=trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rentakill Rita (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=renta-kill-rita" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rentakill Rita</a>
 
 
 ## Основна інформація
@@ -36,15 +45,17 @@ title: "Rentakill Rita"
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2
 - **Кількість гравців:** 1 player
-- **Додаткові теги:** 4-color mode
+- **Додаткові теги:** 4-color mode, Isometric
 ### Розробка
 - **Рік випуску:** 1987
 - **Автор:** Robin Thompson
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/renta-kill-rita/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4093/ZX-Spectrum/Rentakill_Rita)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Renta-Kill_Rita.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/renta-kill_rita.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1098) *(Telegram-канал Vibrant Waves)*
 
 

@@ -11,7 +11,6 @@
 
 
 - △ [Quadrillion](quadrillion-c16.md)
-- △ [Quahappy!](quahappy-agd.md)
 - 🅸 [Quatris](quatris-isdos.md)
 - △ [Quazatron](quazatron-zx.md)
 - 𝔹 [The Queen of Hearts](queen-of-hearts-bas.md)

@@ -18,4 +18,4 @@ title: "Klive IDE"
 
 [Скорочений опис роботи з платформою Enterprise](https://kliveide.net/en/guides/machines/enterprise)
 
-[Розробка проектів для Ентерпрайзу у Klive IDE](https://kliveide.net/en/guides/machines/enterprise)
+[Розробка проектів для Ентерпрайзу у Klive IDE](https://kliveide.net/en/reference/z80-assembler/enterprise/)

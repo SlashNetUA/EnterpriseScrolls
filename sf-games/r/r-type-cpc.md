@@ -21,21 +21,38 @@ title: "R-Type"
 **ID:** r-type-cpc
 
 
+**Жанри:** Екшн, Шутем-ап
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_r-type-cpc_01.png" width="24%">
 <img src="screens/scrn_r-type-cpc_02.png" width="24%">
 <img src="screens/scrn_r-type-cpc_03.png" width="24%">
 <img src="screens/scrn_r-type-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=r-type&v=cpc" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">R-Type</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Геймплей
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1988, 2012
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/R-Type_CPC.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/r-type/#r-type-amstrad-cpc)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=7174)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/R-Type_CPC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/r-type_cpc.rar)
 
 
 ## Відео

@@ -30,6 +30,10 @@ title: "Rush!"
 <img src="screens/scrn_rush-tvc_03.png" width="24%">
 <img src="screens/scrn_rush-tvc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=rush" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rush!</a>
+
 
 ## Опис
 
@@ -47,16 +51,18 @@ title: "Rush!"
 - **Додаткові теги:** 16-color mode, DevTool
 ### Розробка
 - **Рік випуску:** 2024
-- **Автор:** Kis Robert
+- **Автор:** Róbert Kis (AnyStone)
 - **Компанія:** AnyStone Games
 
 
 ## Посилання
 - [Домашня сторінка](https://anystone.games/?lang=en&platform=Enterprise+128#en/game-rush-ep)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Rush.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/rush/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/tvc-rl/rush!/)
-- [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rush.rar)
 - [Завантажити](https://downloads.anystone.games/rush-enterprise-com)
+- [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rush.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/rush.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/915) *(Telegram-канал Vibrant Waves)*
 
 

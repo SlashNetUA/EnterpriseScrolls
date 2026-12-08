@@ -18,15 +18,22 @@ title: "Return to Eden"
 **ID:** return-to-eden
 
 
+**Жанри:** Текстова пригода
+
 ## Примітка
 
-﻿⚠ IS-Basic interpreter is required to run this game.
+⚠ IS-Basic interpreter is required to run this game.
+Official release
 
 ## Скріншоти
 <img src="screens/scrn_return-to-eden_01.png" width="24%">
 <img src="screens/scrn_return-to-eden_02.png" width="24%">
 <img src="screens/scrn_return-to-eden_03.png" width="24%">
 <img src="screens/scrn_return-to-eden_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=return-to-eden" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Return to Eden</a>
 
 
 ## Основна інформація
@@ -36,11 +43,17 @@ title: "Return to Eden"
 - **Програмні:** IS-Basic
 ### Геймплей
 - **Керування:** Keyboard
-- **Додаткові теги:** Text40 mode
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Text40 mode, A-code
+### Розробка
+- **Рік випуску:** 1984
+- **Компанія:** Level 9 Computing
 
 
 ## Посилання
 - [Домашня сторінка](http://l9memorial.if-legends.org/html/rte.html)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/return-to-eden/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Return_to_Eden.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/return_to_eden.rar)
 
 

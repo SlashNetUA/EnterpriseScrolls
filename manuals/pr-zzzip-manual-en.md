@@ -134,7 +134,7 @@ Zzzip will accept most [DEF](is-basic-man-en/commands/man_cs-def.md) commands, t
 
 An exception to the "globals only" rule is that if a variable within a [DEF](is-basic-man-en/commands/man_cs-def.md) block has the same name as the block itself, it may be used in a [LET](is-basic-man-en/commands/man_cs-let.md) statement and Zzzip will then treat it as a local variable. This enables a [DEF](is-basic-man-en/commands/man_cs-def.md) block to return a value to the main program. Take as an example the following function:
 
-```
+```basic
 1000 DEF TEN
 1010   LET TEN=10
 1020 END DEF
@@ -262,17 +262,17 @@ Copyright 1986 Peter Hiner and Boxsoft
 
 Double reference
 
-Если была объявлена переменная(массив), а после того сделано присвоение/объявление обычной переменной с тем же именем.
+Якщо буда визначена змінна(масив), а після цього зроблено присвоєння/оголошення звичайної змінної з тим самим ім'ям.
 
-```
+```basic
 NUMERIC LINE$(2)
 LET LINE$(1)="string"
 LET LINE$="here is error"
 ```
 
-Или было использовано одно и то же имя и для переменной, и для функции. Например:  
+Або було використано одне й те саме ім'я і для змінної, і для функції. Наприклад:
 
-```
+```basic
 LET MACSKA=8  
 DEF MACSKA(I,J)=...
 ```

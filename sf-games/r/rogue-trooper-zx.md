@@ -18,20 +18,37 @@ title: "Rogue Trooper"
 **ID:** rogue-trooper-zx
 
 
+**Жанри:** Екшн, Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_rogue-trooper-zx_01.png" width="24%">
 <img src="screens/scrn_rogue-trooper-zx_02.png" width="24%">
 <img src="screens/scrn_rogue-trooper-zx_03.png" width="24%">
 <img src="screens/scrn_rogue-trooper-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=rogue-trooper" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rogue Trooper</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode, Isometric
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Rogue_Trooper.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/rogue-trooper/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4225/ZX-Spectrum/Rogue_Trooper)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rogue_Trooper.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/rogue_trooper.rar)
 
 

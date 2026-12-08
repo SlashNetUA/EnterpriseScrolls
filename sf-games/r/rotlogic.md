@@ -18,16 +18,39 @@ title: "Rotlogic"
 **ID:** rotlogic
 
 
+**Жанри:** Логічна
+
+## Примітка
+
+Homebrew
+
 ## Скріншоти
 <img src="screens/scrn_rotlogic_01.png" width="24%">
 <img src="screens/scrn_rotlogic_02.png" width="24%">
 <img src="screens/scrn_rotlogic_03.png" width="24%">
 <img src="screens/scrn_rotlogic_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=rotlogic" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rotlogic</a>
+
+
+## Основна інформація
+- **Мови:** Угорська
+- **Оригінальна платформа:** Enterprise
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1992
+- **Автор:** Haluska László (Hsoft)
+
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Rotlogic.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/rotlogic/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rotlogic.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/rotlogic.rar)
 
 
 ## Відео

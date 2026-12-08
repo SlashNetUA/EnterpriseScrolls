@@ -1,5 +1,5 @@
 ---
-title: "Quahappy!"
+title: "Pheenix"
 ---
 
 ﻿[0-9](../0/games-0.md) - [A](../a/games-a.md) - [B](../b/games-b.md) - [C](../c/games-c.md) - [D](../d/games-d.md) - [E](../e/games-e.md) - [F](../f/games-f.md) - [G](../g/games-g.md) - [H](../h/games-h.md) - [I](../i/games-i.md) - [J](../j/games-j.md) - [K](../k/games-k.md) - [L](../l/games-l.md) - [M](../m/games-m.md) - [N](../n/games-n.md) - [O](../o/games-o.md) - [P](../p/games-p.md) - [Q](../q/games-q.md) - [R](../r/games-r.md) - [S](../s/games-s.md) - [T](../t/games-t.md) - [U](../u/games-u.md) - [V](../v/games-v.md) - [W](../w/games-w.md) - [X](../x/games-x.md) - [Y](../y/games-y.md) - [Z](../z/games-z.md)
@@ -12,30 +12,39 @@ title: "Quahappy!"
 
 ----------
 
-# Quahappy!
+# Pheenix
 
 
-**ID:** quahappy-agd
+**ID:** pheenix-zx
 
+
+**Жанри:** Екшн, Space Invaders-подібна
 
 ## Примітка
 
-Test AGD version
+Unofficial conversion
 
 ## Скріншоти
-<img src="screens/scrn_quahappy-agd_01.png" width="24%">
-<img src="screens/scrn_quahappy-agd_02.png" width="24%">
-<img src="screens/scrn_quahappy-agd_03.png" width="24%">
-<img src="screens/scrn_quahappy-agd_04.png" width="24%">
+<img src="screens/scrn_pheenix-zx_01.png" width="24%">
+<img src="screens/scrn_pheenix-zx_02.png" width="24%">
+<img src="screens/scrn_pheenix-zx_03.png" width="24%">
+<img src="screens/scrn_pheenix-zx_04.png" width="24%">
 
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
 ### Геймплей
-- **Додаткові теги:** AGD
+- **Керування:** Keyboard, Internal Joy, External Joy 1, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1983
+- **Автор:** Martin W. Ward
 
 
 ## Посилання
-- [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/34310/ZX-Spectrum/Quahappy)
+- [Тема на форумі enterpriseforever](https://enterpriseforever.com/games/pheenix-converted-from-spectrum)
+- [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3690/ZX-Spectrum/Pheenix)
 
 

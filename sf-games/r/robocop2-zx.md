@@ -18,20 +18,39 @@ title: "RoboCop 2"
 **ID:** robocop2-zx
 
 
+**Жанри:** Екшн, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_robocop2-zx_01.png" width="24%">
 <img src="screens/scrn_robocop2-zx_02.png" width="24%">
 <img src="screens/scrn_robocop2-zx_03.png" width="24%">
 <img src="screens/scrn_robocop2-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=robocop-2&v=robocop2-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">RoboCop 2 (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=robocop-2&v=robocop2-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">RoboCop 2</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Robocop2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/robocop-2/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4181/ZX-Spectrum/RoboCop_2)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Robocop2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/robocop2.rar)
 
 

@@ -18,19 +18,37 @@ title: "Rygar"
 **ID:** rygar-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_rygar-zx_01.png" width="24%">
 <img src="screens/scrn_rygar-zx_02.png" width="24%">
 <img src="screens/scrn_rygar-zx_03.png" width="24%">
 <img src="screens/scrn_rygar-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=rygar&v=attus" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rygar (Attus)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=rygar&v=laszloh" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Rygar (LaszloH)</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/rygar/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4284/ZX-Spectrum/Rygar)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Rygar.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/rygar.rar)
 
 

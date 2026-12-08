@@ -30,6 +30,10 @@ title: "Quoridor"
 <img src="screens/scrn_quoridor-tvc_03.png" width="24%">
 <img src="screens/scrn_quoridor-tvc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=quoridor" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Quoridor</a>
+
 
 ## Опис
 
@@ -54,8 +58,10 @@ Quoridor — це абстрактна настільна стратегічна
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Quoridor.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/quoridor/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/tvc-rl/quoridor/)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Quoridor.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/quoridor.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1193) *(Telegram-канал Vibrant Waves)*
 
 
