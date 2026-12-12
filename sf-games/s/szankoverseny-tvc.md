@@ -1,5 +1,5 @@
 ---
-title: "﻿Szánkóverseny"
+title: "Szánkóverseny"
 ---
 
 ﻿[0-9](../0/games-0.md) - [A](../a/games-a.md) - [B](../b/games-b.md) - [C](../c/games-c.md) - [D](../d/games-d.md) - [E](../e/games-e.md) - [F](../f/games-f.md) - [G](../g/games-g.md) - [H](../h/games-h.md) - [I](../i/games-i.md) - [J](../j/games-j.md) - [K](../k/games-k.md) - [L](../l/games-l.md) - [M](../m/games-m.md) - [N](../n/games-n.md) - [O](../o/games-o.md) - [P](../p/games-p.md) - [Q](../q/games-q.md) - [R](../r/games-r.md) - [S](../s/games-s.md) - [T](../t/games-t.md) - [U](../u/games-u.md) - [V](../v/games-v.md) - [W](../w/games-w.md) - [X](../x/games-x.md) - [Y](../y/games-y.md) - [Z](../z/games-z.md)
@@ -12,7 +12,7 @@ title: "﻿Szánkóverseny"
 
 ----------
 
-# ﻿Szánkóverseny
+# Szánkóverseny
 
 
 **ID:** szankoverseny-tvc
@@ -20,12 +20,19 @@ title: "﻿Szánkóverseny"
 
 **Жанри:** Аркада
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_szankoverseny-tvc_01.png" width="24%">
 <img src="screens/scrn_szankoverseny-tvc_02.png" width="24%">
 <img src="screens/scrn_szankoverseny-tvc_03.png" width="24%">
 <img src="screens/scrn_szankoverseny-tvc_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=szankoverseny" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Szánkóverseny</a>
 
 
 ## Основна інформація
@@ -44,7 +51,9 @@ title: "﻿Szánkóverseny"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Szankoverseny.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/szankoverseny/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Szankoverseny.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/szankoverseny.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1102) *(Telegram-канал Vibrant Waves)*
 
 

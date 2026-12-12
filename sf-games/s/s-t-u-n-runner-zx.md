@@ -18,20 +18,37 @@ title: "S.T.U.N. Runner"
 **ID:** s-t-u-n-runner-zx
 
 
+**Жанри:** Аркада, Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_s-t-u-n-runner-zx_01.png" width="24%">
 <img src="screens/scrn_s-t-u-n-runner-zx_02.png" width="24%">
 <img src="screens/scrn_s-t-u-n-runner-zx_03.png" width="24%">
 <img src="screens/scrn_s-t-u-n-runner-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=stun-runner" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">S.T.U.N. Runner</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/STUN_Runner.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/stun-runner/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4965/ZX-Spectrum/STUN_Runner)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Stun_Runner.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/stun_runner.rar)
 
 

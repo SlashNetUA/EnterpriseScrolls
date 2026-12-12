@@ -29,6 +29,10 @@ title: "Sorcerer"
 <img src="screens/scrn_sorcerer-zcode_02.png" width="24%">
 <img src="screens/scrn_sorcerer-zcode_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sorcerer" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sorcerer</a>
+
 
 ## Опис
 
@@ -37,6 +41,7 @@ title: "Sorcerer"
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Multiplatform
 ### Загальні системні вимоги
 - **Апаратні:** EXDOS
 - **Програмні:** IS-DOS
@@ -50,8 +55,10 @@ title: "Sorcerer"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sorcerer/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id%2C498/Sorcerer.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sorcerer.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sorcerer.rar)
 
 
 ## [Керування](../controllers.md)

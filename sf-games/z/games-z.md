@@ -11,6 +11,7 @@
 
 
 - △ [Z](z-zx.md)
+- △ [Zaxx](zaxx-cpc.md)
 - △ [Zaxxon](zaxxon-zx.md)
 - 🅂 [zDooM](zdoom-symbos.md)
 - 🅸 [Zen the Quest](zen-the-quest-isdos.md)

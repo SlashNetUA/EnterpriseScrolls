@@ -20,12 +20,19 @@ title: "The Speccies"
 
 **Жанри:** Логічна
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_speccies1-zx_01.png" width="24%">
 <img src="screens/scrn_speccies1-zx_02.png" width="24%">
 <img src="screens/scrn_speccies1-zx_03.png" width="24%">
 <img src="screens/scrn_speccies1-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=the-speccies" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">The Speccies</a>
 
 
 ## Основна інформація
@@ -44,9 +51,11 @@ title: "The Speccies"
 
 ## Посилання
 - [Домашня сторінка](https://tardis.dk/wordpress/?page_id=1011)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/the-speccies/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/spectrum-rol/speccies/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/30027/ZX-Spectrum/The_Speccies)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Speccies.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/speccies.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1118) *(Telegram-канал Vibrant Waves)*
 
 

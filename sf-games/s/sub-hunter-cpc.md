@@ -18,22 +18,40 @@ title: "Sub Hunter"
 **ID:** sub-hunter-cpc
 
 
+**Жанри:** Аркада
+
+## Примітка
+
+Approved conversion
+
 ## Скріншоти
 <img src="screens/scrn_sub-hunter-cpc_01.png" width="24%">
 <img src="screens/scrn_sub-hunter-cpc_02.png" width="24%">
 <img src="screens/scrn_sub-hunter-cpc_03.png" width="24%">
 <img src="screens/scrn_sub-hunter-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sub-hunter" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sub Hunter</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 2011
 
 
 ## Посилання
 - [Домашня сторінка](https://www.psytronik.net/newsite/index.php/cpc/15-sub-cpc)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Sub_Hunter.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sub-hunter/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=6258)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sub_Hunter.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sub_hunter.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/726) *(Telegram-канал Vibrant Waves)*
 
 

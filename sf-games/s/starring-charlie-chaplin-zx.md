@@ -18,18 +18,36 @@ title: "Starring Charlie Chaplin"
 **ID:** starring-charlie-chaplin-zx
 
 
+**Жанри:** Аркада
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_starring-charlie-chaplin-zx_01.png" width="24%">
 <img src="screens/scrn_starring-charlie-chaplin-zx_02.png" width="24%">
 <img src="screens/scrn_starring-charlie-chaplin-zx_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=starring-charlie-chaplin" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Starring Charlie Chaplin (ENG)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=starring-charlie-chaplin&v=hun" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Starring Charlie Chaplin (HUN)</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська, Угорська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/starring-charlie-chaplin/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4875/ZX-Spectrum/Starring_Charlie_Chaplin)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Starring_Charlie_Chaplin.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/starring_charlie_chaplin.rar)
 
 

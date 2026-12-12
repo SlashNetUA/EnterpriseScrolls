@@ -23,12 +23,19 @@ title: "Sheepish"
 
 **Жанри:** Аркада, Платформер
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_sheepish-zx_01.png" width="24%">
 <img src="screens/scrn_sheepish-zx_02.png" width="24%">
 <img src="screens/scrn_sheepish-zx_03.png" width="24%">
 <img src="screens/scrn_sheepish-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sheepish" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sheepish</a>
 
 
 ## Основна інформація
@@ -46,9 +53,11 @@ title: "Sheepish"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sheepish/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/jatekok/sheepish/msg96974/#msg96974)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/43030/ZX-Spectrum/Sheepish)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Sheepish.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sheepish.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1217) *(Telegram-канал Vibrant Waves)*
 
 

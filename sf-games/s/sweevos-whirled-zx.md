@@ -18,20 +18,37 @@ title: "Sweevo's Whirled"
 **ID:** sweevos-whirled-zx
 
 
+**Жанри:** Аркада, Пригодницька, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sweevos-whirled-zx_01.png" width="24%">
 <img src="screens/scrn_sweevos-whirled-zx_02.png" width="24%">
 <img src="screens/scrn_sweevos-whirled-zx_03.png" width="24%">
 <img src="screens/scrn_sweevos-whirled-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sweevos-whirled" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sweevo's Whirled</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode, Isometric
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Sweevos_Whirled.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sweevos-whirled/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/5086/ZX-Spectrum/Sweevos_Whirled)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sweevos_Whirled.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sweevos_whirled.rar)
 
 

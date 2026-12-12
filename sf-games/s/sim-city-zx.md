@@ -18,20 +18,38 @@ title: "Sim City"
 **ID:** sim-city-zx
 
 
+**Жанри:** Стратегія, Менеджмент
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sim-city-zx_01.png" width="24%">
 <img src="screens/scrn_sim-city-zx_02.png" width="24%">
 <img src="screens/scrn_sim-city-zx_03.png" width="24%">
 <img src="screens/scrn_sim-city-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sim-city" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sim City (ENG)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=sim-city&v=hun" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sim City (HUN)</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська, Угорська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/SimCity.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sim-city/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4509/ZX-Spectrum/Sim_City)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Simcity.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/simcity.rar)
 
 

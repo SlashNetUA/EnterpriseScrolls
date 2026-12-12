@@ -21,20 +21,38 @@ title: "SAS Combat Simulator"
 **ID:** sas-combat-simulator-zx
 
 
+**Жанри:** Екшн, Шутем-ап
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sas-combat-simulator-zx_01.png" width="24%">
 <img src="screens/scrn_sas-combat-simulator-zx_02.png" width="24%">
 <img src="screens/scrn_sas-combat-simulator-zx_03.png" width="24%">
 <img src="screens/scrn_sas-combat-simulator-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sas-combat-simulator" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">SAS Combat Simulator</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1989
+- **Автор:** Jason Falcus, Adrian Ludley, David Whittaker
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/SAS_Combat_Simulator.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sas-combat-simulator/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9409/ZX-Spectrum/SAS_Combat_Simulator)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/SAS_Combat_Simulator.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sas_combat_simulator.rar)
 
 

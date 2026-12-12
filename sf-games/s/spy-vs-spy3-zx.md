@@ -18,19 +18,36 @@ title: "Spy vs Spy III: Arctic Antics"
 **ID:** spy-vs-spy3-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_spy-vs-spy3-zx_01.png" width="24%">
 <img src="screens/scrn_spy-vs-spy3-zx_02.png" width="24%">
 <img src="screens/scrn_spy-vs-spy3-zx_03.png" width="24%">
 <img src="screens/scrn_spy-vs-spy3-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=spy-vs-spy-iii-arctic-antics" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Spy vs Spy III: Arctic Antics</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/spy-vs-spy-iii-arctic-antics/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4791/ZX-Spectrum/Spy_vs_Spy_III_Arctic_Antics)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Spy_vs_Spy_3.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/spy_vs_spy_3.rar)
 
 

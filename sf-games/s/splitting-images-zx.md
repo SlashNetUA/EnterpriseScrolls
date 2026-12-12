@@ -18,20 +18,37 @@ title: "Splitting Images"
 **ID:** splitting-images-zx
 
 
+**Жанри:** Логічна
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_splitting-images-zx_01.png" width="24%">
 <img src="screens/scrn_splitting-images-zx_02.png" width="24%">
 <img src="screens/scrn_splitting-images-zx_03.png" width="24%">
 <img src="screens/scrn_splitting-images-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=splitting-images" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Splitting Images</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1986
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/splitting-images/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4770/ZX-Spectrum/Splitting_Images)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Splitting_Images.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/splitting_images.rar)
 
 
 ## Відео

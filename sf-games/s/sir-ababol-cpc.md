@@ -18,22 +18,44 @@ title: "Sir Ababol"
 **ID:** sir-ababol-cpc
 
 
+**Жанри:** Аркада, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sir-ababol-cpc_01.png" width="24%">
 <img src="screens/scrn_sir-ababol-cpc_02.png" width="24%">
 <img src="screens/scrn_sir-ababol-cpc_03.png" width="24%">
 <img src="screens/scrn_sir-ababol-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sir-ababol" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sir Ababol</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Загальні системні вимоги
+- **Апаратні:** EP128
+### Геймплей
+- **Керування:** Internal Joy, External Joy 2
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 4-color mode
+### Розробка
+- **Рік випуску:** 2010
+- **Компанія:** The Mojon Twins
 
 
 ## Посилання
 - [Домашня сторінка](https://www.mojontwins.com/juegos_mojonos/sir-ababol-cpc/)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Sir_Ababol.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sir-ababol/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=6248)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sir_Ababol.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sir_ababol.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/686) *(Telegram-канал Vibrant Waves)*
 
 

@@ -30,6 +30,10 @@ title: "Space Invaders Arcade Plus"
 <img src="screens/scrn_space-invaders-plus-arcade_03.png" width="24%">
 <img src="screens/scrn_space-invaders-plus-arcade_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=space-invaders-plus" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Space Invaders Arcade Plus</a>
+
 
 ## Опис
 
@@ -51,8 +55,10 @@ Space Invaders - це просто найвпливовіша відеогра �
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/space-invaders-plus/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/konvertalas/space-invaders-arcade-version-2285/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Space_Invaders_Plus.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/space_invaders_plus.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/753?single) *(Telegram-канал Vibrant Waves)*
 
 

@@ -26,9 +26,14 @@ title: "Spellbreaker"
 <img src="screens/scrn_spellbreaker-zcode_02.png" width="24%">
 <img src="screens/scrn_spellbreaker-zcode_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=spellbreaker" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Spellbreaker</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Multiplatform
 ### Загальні системні вимоги
 - **Апаратні:** EXDOS
 - **Програмні:** IS-DOS
@@ -42,7 +47,9 @@ title: "Spellbreaker"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/spellbreaker/)
 - [Інформація про гру (SolutionArchive.com)](http://solutionarchive.com/game/id%2C503/Spellbreaker.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Spellbreaker.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/spellbreaker.rar)
 
 

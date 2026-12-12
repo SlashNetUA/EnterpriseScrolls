@@ -18,20 +18,37 @@ title: "Stunt Car Racer"
 **ID:** stunt-car-racer-zx
 
 
+**Жанри:** Перегони
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_stunt-car-racer-zx_01.png" width="24%">
 <img src="screens/scrn_stunt-car-racer-zx_02.png" width="24%">
 <img src="screens/scrn_stunt-car-racer-zx_03.png" width="24%">
 <img src="screens/scrn_stunt-car-racer-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=stunt-car-racer" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Stunt Car Racer</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode, Vector/wireframe graphics
+### Розробка
+- **Рік випуску:** 1989
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Stunt_Car_Racer.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/stunt-car-racer/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4969/ZX-Spectrum/Stunt_Car_Racer)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Stunt_Car_Racer.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/stunt_car_racer.rar)
 
 

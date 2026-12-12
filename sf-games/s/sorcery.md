@@ -30,6 +30,10 @@ Original Enterprise version
 <img src="screens/scrn_sorcery_03.png" width="24%">
 <img src="screens/scrn_sorcery_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sorcery&v=sorcery" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sorcery</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
@@ -37,14 +41,21 @@ Original Enterprise version
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
 ### Геймплей
+- **Керування:** Internal Joy, External Joy 1, External Joy 2
 - **Кількість гравців:** 1 player
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1985
+- **Автор:** Paul Jay Broadhead, Dave Chapman, Andy Wilson, Ian Mathias, Steve Webb, Patricia Mitchell, Martin Wheeler
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Sorcery.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sorcery/#sorcery-enterprise)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/jatekok/sorcery/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=1988)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sorcery.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sorcery.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/698) *(Telegram-канал Vibrant Waves)*
 
 

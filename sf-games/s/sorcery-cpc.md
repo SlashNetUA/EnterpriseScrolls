@@ -20,12 +20,19 @@ title: "Sorcery"
 
 **Жанри:** Екшн, Пригодницька
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_sorcery-cpc_01.png" width="24%">
 <img src="screens/scrn_sorcery-cpc_02.png" width="24%">
 <img src="screens/scrn_sorcery-cpc_03.png" width="24%">
 <img src="screens/scrn_sorcery-cpc_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sorcery&v=cpc" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sorcery</a>
 
 
 ## Основна інформація
@@ -34,14 +41,21 @@ title: "Sorcery"
 ### Загальні системні вимоги
 - **Апаратні:** EP128
 ### Геймплей
+- **Керування:** Internal Joy, External Joy 1, External Joy 2
 - **Кількість гравців:** 1 player
 - **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1985
+- **Автор:** Dave Chapman, Andy Wilson, Ian Mathias, Steve Webb, Patricia Mitchell, Martin Wheeler
+- **Компанія:** The Gang of Five
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Sorcery_CPC.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sorcery/#sorcery-amstrad-cpc)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=1988)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sorcery_CPC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sorcery_cpc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/698) *(Telegram-канал Vibrant Waves)*
 
 

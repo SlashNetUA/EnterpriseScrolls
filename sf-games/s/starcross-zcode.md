@@ -29,6 +29,7 @@ title: "Starcross"
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Multiplatform
 ### Загальні системні вимоги
 - **Апаратні:** EXDOS
 - **Програмні:** IS-DOS
@@ -42,7 +43,9 @@ title: "Starcross"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/starcross/)
 - [Інформація про гру (SolutionArchive.com)](https://solutionarchive.com/game/id%2C512/Starcross.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Starcross.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/starcross.rar)
 
 

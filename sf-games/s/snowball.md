@@ -18,28 +18,42 @@ title: "Snowball"
 **ID:** snowball
 
 
+**Жанри:** Текстова пригода
+
 ## Примітка
 
-﻿⚠ IS-Basic interpreter is required to run this game.
+⚠ IS-Basic interpreter is required to run this game.
+Official release
 
 ## Скріншоти
 <img src="screens/scrn_snowball_01.png" width="24%">
 <img src="screens/scrn_snowball_02.png" width="24%">
 <img src="screens/scrn_snowball_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=snowball" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Snowball</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
 - **Програмні:** IS-Basic
 ### Геймплей
 - **Керування:** Keyboard
 - **Кількість гравців:** 1 player
-- **Додаткові теги:** Text40 mode
+- **Додаткові теги:** Text40 mode, A-code
+### Розробка
+- **Рік випуску:** 1984
+- **Компанія:** Level 9 Computing
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/snowball/)
 - [Інформація про гру (SolutionArchive.com)](https://solutionarchive.com/game/id%2C497/Snowball.html)
+- [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Snowball.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/snowball.rar)
 
 

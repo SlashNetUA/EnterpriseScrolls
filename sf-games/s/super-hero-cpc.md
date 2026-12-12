@@ -18,21 +18,38 @@ title: "Super Hero"
 **ID:** super-hero-cpc
 
 
+**Жанри:** Екшн, Платформер, Лабіринт
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_super-hero-cpc_01.png" width="24%">
 <img src="screens/scrn_super-hero-cpc_02.png" width="24%">
 <img src="screens/scrn_super-hero-cpc_03.png" width="24%">
 <img src="screens/scrn_super-hero-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=super-hero" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Super Hero</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Геймплей
+- **Додаткові теги:** 4-color mode, Isometric
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/super-hero/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/cpc-rl/cpc/msg19392/#msg19392)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=2125)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Super_Hero.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/super_hero.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1074) *(Telegram-канал Vibrant Waves)*
 
 

@@ -18,20 +18,37 @@ title: "Spy vs Spy II: The Island Caper"
 **ID:** spy-vs-spy2-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_spy-vs-spy2-zx_01.png" width="24%">
 <img src="screens/scrn_spy-vs-spy2-zx_02.png" width="24%">
 <img src="screens/scrn_spy-vs-spy2-zx_03.png" width="24%">
 <img src="screens/scrn_spy-vs-spy2-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=spy-vs-spy-ii-the-island-caper" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Spy vs Spy II: The Island Caper</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Spy_vs_Spy_2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/spy-vs-spy-ii-the-island-caper/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4788/ZX-Spectrum/Spy_vs_Spy_II_The_Island_Caper)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Spy_vs_Spy_2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/spy_vs_spy_2.rar)
 
 

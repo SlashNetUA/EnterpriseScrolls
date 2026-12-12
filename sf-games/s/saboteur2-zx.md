@@ -21,21 +21,39 @@ title: "Saboteur 2"
 **ID:** saboteur2-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_saboteur2-zx_01.png" width="24%">
 <img src="screens/scrn_saboteur2-zx_02.png" width="24%">
 <img src="screens/scrn_saboteur2-zx_03.png" width="24%">
 <img src="screens/scrn_saboteur2-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=saboteur-2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Saboteur 2</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Saboteur2.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/saboteur-2/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4295/ZX-Spectrum/Saboteur_II)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Saboteur2.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/saboteur2.rar)
 
 
 ## Відео

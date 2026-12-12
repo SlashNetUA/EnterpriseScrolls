@@ -20,26 +20,36 @@ title: "Shoot'em Up!"
 
 **Жанри:** Аркада, Скролшутер
 
+## Примітка
+
+Homebrew
 
 ## Скріншоти
 <img src="screens/scrn_shootem-up_01.png" width="24%">
 <img src="screens/scrn_shootem-up_02.png" width="24%">
 <img src="screens/scrn_shootem-up_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=shootem-up" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Shoot'em Up!</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
 - **Оригінальна платформа:** Enterprise
 ### Геймплей
+- **Кількість гравців:** 1 player
 - **Додаткові теги:** 4-color mode
 ### Розробка
 - **Рік випуску:** 1992
-- **Автор:** Vincze Béla György (EDC)
+- **Автор:** Vincze Béla György (EDC / Exosworm Digital Corp. / egzo)
 
 
 ## Посилання
 - [Домашня сторінка](https://web.archive.org/web/20020603121054/http://www.hszk.bme.hu/~vb021/myworks.html)
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Shoot_emUp.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/shootem-up/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Shoot.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/shoot.rar)
 
 

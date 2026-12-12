@@ -18,18 +18,35 @@ title: "Sito Pons 500cc Grand Prix"
 **ID:** sito-pons-500cc-grand-prix-zx
 
 
+**Жанри:** Перегони
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sito-pons-500cc-grand-prix-zx_01.png" width="24%">
 <img src="screens/scrn_sito-pons-500cc-grand-prix-zx_02.png" width="24%">
 <img src="screens/scrn_sito-pons-500cc-grand-prix-zx_03.png" width="24%">
 <img src="screens/scrn_sito-pons-500cc-grand-prix-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sito-pons" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sito Pons 500cc Grand Prix</a>
+
 
 ## Основна інформація
+- **Мови:** Іспанська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sito-pons/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4528/ZX-Spectrum/Sito_Pons_500cc_Grand_Prix)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sito.zip)
 
 

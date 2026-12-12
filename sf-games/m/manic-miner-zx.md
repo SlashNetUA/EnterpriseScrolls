@@ -48,6 +48,7 @@ Unofficial conversion
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Manic_Miner_1_2.htm)
 - [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/manic-miner/)
+- [Тема на форумі enterpriseforever](https://enterpriseforever.com/games/manic-miner-running-natively-on-enterprise/msg98017/#msg98017)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/3012/ZX-Spectrum/Manic_Miner)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Manic_Miner.rar)
 - [Завантажити](https://programs.enterpriseforever.com/downloads/manic_miner.rar)

@@ -21,19 +21,36 @@ title: "Sigma 7"
 **ID:** sigma7-zx
 
 
+**Жанри:** Екшн, Шутем-ап
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sigma7-zx_01.png" width="24%">
 <img src="screens/scrn_sigma7-zx_02.png" width="24%">
 <img src="screens/scrn_sigma7-zx_03.png" width="24%">
 <img src="screens/scrn_sigma7-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sigma-7" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sigma 7</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode, Isometric
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sigma-7/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4498/ZX-Spectrum/Sigma_7)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sigma-7.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sigma-7.rar)
 
 

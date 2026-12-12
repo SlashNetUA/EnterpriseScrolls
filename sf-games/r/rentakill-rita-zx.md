@@ -52,6 +52,7 @@ Unofficial conversion
 
 
 ## Посилання
+- [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Renta-Kill_Rita.htm)
 - [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/renta-kill-rita/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4093/ZX-Spectrum/Rentakill_Rita)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Renta-Kill_Rita.rar)

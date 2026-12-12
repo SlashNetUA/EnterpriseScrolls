@@ -20,12 +20,19 @@ title: "Skeleton Gelatin"
 
 **Жанри:** Логічна, Платформер
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_skeleton-gelatin_01.png" width="24%">
 <img src="screens/scrn_skeleton-gelatin_02.png" width="24%">
 <img src="screens/scrn_skeleton-gelatin_03.png" width="24%">
 <img src="screens/scrn_skeleton-gelatin_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=skeleton-gelatin" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Skeleton Gelatin</a>
 
 
 ## Основна інформація
@@ -44,6 +51,8 @@ title: "Skeleton Gelatin"
 
 ## Посилання
 - [Домашня сторінка](https://adamatomic.itch.io/skeleton-gelatin)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/skeleton-gelatin/)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/skelgel.zip)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/958) *(Telegram-канал Vibrant Waves)*
 
 

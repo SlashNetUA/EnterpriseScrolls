@@ -18,14 +18,21 @@ title: "Space Bubble"
 **ID:** space-bubble
 
 
-**Жанри:** Аркада
+**Жанри:** Аркада, Шутем-ап, Space Invaders-подібна
 
+## Примітка
+
+Homebrew
 
 ## Скріншоти
 <img src="screens/scrn_space-bubble_01.png" width="24%">
 <img src="screens/scrn_space-bubble_02.png" width="24%">
 <img src="screens/scrn_space-bubble_03.png" width="24%">
 <img src="screens/scrn_space-bubble_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=space-bubble" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Space Bubble</a>
 
 
 ## Основна інформація
@@ -34,7 +41,7 @@ title: "Space Bubble"
 ### Геймплей
 - **Керування:** Keyboard, Internal Joy
 - **Кількість гравців:** 1 player
-- **Додаткові теги:** 4-color mode (lores)
+- **Додаткові теги:** 4-color mode
 ### Розробка
 - **Рік випуску:** 1989
 - **Компанія:** Infosoft
@@ -42,6 +49,8 @@ title: "Space Bubble"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Space_Bubble.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/space-bubble/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Space_Bubble.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/space_bubble.rar)
 
 

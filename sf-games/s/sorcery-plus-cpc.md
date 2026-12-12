@@ -21,22 +21,42 @@ title: "Sorcery Plus"
 **ID:** sorcery-plus-cpc
 
 
+**Жанри:** Пригодницька, Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sorcery-plus-cpc_01.png" width="24%">
 <img src="screens/scrn_sorcery-plus-cpc_02.png" width="24%">
 <img src="screens/scrn_sorcery-plus-cpc_03.png" width="24%">
 <img src="screens/scrn_sorcery-plus-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sorcery&v=plus" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sorcery Plus</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 16-color mode
+### Розробка
+- **Рік випуску:** 1985
+- **Автор:** Dave Chapman, Andy Wilson, Ian Mathias, Steve Webb, Patricia Mitchell, Martin Wheeler
+- **Компанія:** The Gang of Five
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Sorcery_Plus.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sorcery/#sorcery-plus-amstrad-cpc)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/jatekok/sorcery/)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=1989)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sorcery_Plus.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sorcery_plus.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/702) *(Telegram-канал Vibrant Waves)*
 
 

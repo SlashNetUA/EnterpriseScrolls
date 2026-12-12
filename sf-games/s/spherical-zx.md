@@ -30,6 +30,10 @@ title: "Spherical"
 <img src="screens/scrn_spherical-zx_03.png" width="24%">
 <img src="screens/scrn_spherical-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=spherical" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Spherical</a>
+
 
 ## Опис
 
@@ -60,8 +64,10 @@ title: "Spherical"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Spherical.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/spherical/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4746/ZX-Spectrum/Spherical)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Spherical.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/spherical.rar)
 
 
 ## [Керування](../controllers.md)

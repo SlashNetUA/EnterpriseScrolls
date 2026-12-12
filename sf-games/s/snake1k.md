@@ -18,20 +18,40 @@ title: "Snake 1k"
 **ID:** snake1k
 
 
+**Жанри:** Аркада, Змійко-подібна
+
+## Примітка
+
+Homebrew
+
 ## Скріншоти
 <img src="screens/scrn_snake1k_01.png" width="24%">
 <img src="screens/scrn_snake1k_02.png" width="24%">
 <img src="screens/scrn_snake1k_03.png" width="24%">
 <img src="screens/scrn_snake1k_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=snake-1k" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Snake 1k</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Text40 mode
+### Розробка
+- **Рік випуску:** 2005
+- **Автор:** Zoltán Povázsay (Povi)
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Snake_1k.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/snake-1k/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Snake_1k.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/snake_1k.rar)
 
 

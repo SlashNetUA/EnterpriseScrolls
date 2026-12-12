@@ -30,6 +30,10 @@ Approved conversion
 <img src="screens/scrn_sandtris-tvc_03.png" width="24%">
 <img src="screens/scrn_sandtris-tvc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sandtris" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">SandTris</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
@@ -47,8 +51,10 @@ Approved conversion
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Ep_Games/Leiras/SandTris.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sandtris/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/tvc-rol/sandtris)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Sandtris.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sandtris.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1229) *(Telegram-канал Vibrant Waves)*
 
 

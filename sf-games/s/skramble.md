@@ -18,16 +18,36 @@ title: "Skramble"
 **ID:** skramble
 
 
+**Жанри:** Екшн, Шутем-ап
+
+## Примітка
+
+Homebrew
+
 ## Скріншоти
 <img src="screens/scrn_skramble_01.png" width="24%">
 <img src="screens/scrn_skramble_02.png" width="24%">
 <img src="screens/scrn_skramble_03.png" width="24%">
 <img src="screens/scrn_skramble_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=skramble&v=v1" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Skramble (v1)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=skramble&v=v2" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Skramble (v2)</a>
+
+
+## Основна інформація
+- **Мови:** Англійська
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 16-color mode
+
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Skramble.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/skramble/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Skramble.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/skramble.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/690) *(Telegram-канал Vibrant Waves)*
 
 

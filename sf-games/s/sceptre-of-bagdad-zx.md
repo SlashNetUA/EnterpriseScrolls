@@ -18,20 +18,38 @@ title: "Sceptre of Bagdad"
 **ID:** sceptre-of-bagdad-zx
 
 
+**Жанри:** Аркада, Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sceptre-of-bagdad-zx_01.png" width="24%">
 <img src="screens/scrn_sceptre-of-bagdad-zx_02.png" width="24%">
 <img src="screens/scrn_sceptre-of-bagdad-zx_03.png" width="24%">
 <img src="screens/scrn_sceptre-of-bagdad-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sceptre-of-bagdad&v=bright" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sceptre of Bagdad</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Sceptre_of_Bagdad.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sceptre-of-bagdad/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4359/ZX-Spectrum/Sceptre_of_Bagdad)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sceptre_of_Bagdad.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sceptre_of_bagdad.rar)
 
 

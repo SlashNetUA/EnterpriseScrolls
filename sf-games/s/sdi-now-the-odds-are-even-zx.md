@@ -21,20 +21,37 @@ title: "SDI: Now the Odds Are Even"
 **ID:** sdi-now-the-odds-are-even-zx
 
 
+**Жанри:** Шутем-ап
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sdi-now-the-odds-are-even-zx_01.png" width="24%">
 <img src="screens/scrn_sdi-now-the-odds-are-even-zx_02.png" width="24%">
 <img src="screens/scrn_sdi-now-the-odds-are-even-zx_03.png" width="24%">
 <img src="screens/scrn_sdi-now-the-odds-are-even-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sdi" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">SDI: Now the Odds Are Even</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/SDI.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sdi/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4384/ZX-Spectrum/SDI-Now_the_Odds_Are_Even)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/SDI.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sdi.rar)
 
 

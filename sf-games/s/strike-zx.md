@@ -21,19 +21,36 @@ title: "Strike!"
 **ID:** strike-zx
 
 
+**Жанри:** Спортивна, Боулінг
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_strike-zx_01.png" width="24%">
 <img src="screens/scrn_strike-zx_02.png" width="24%">
 <img src="screens/scrn_strike-zx_03.png" width="24%">
 <img src="screens/scrn_strike-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=strike" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Strike!</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1987
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/strike/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4945/ZX-Spectrum/Strike)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Strike.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/strike.rar)
 
 

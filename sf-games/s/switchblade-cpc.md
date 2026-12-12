@@ -21,21 +21,39 @@ title: "Switchblade"
 **ID:** switchblade-cpc
 
 
+**Жанри:** Екшн, Платформер
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_switchblade-cpc_01.png" width="24%">
 <img src="screens/scrn_switchblade-cpc_02.png" width="24%">
 <img src="screens/scrn_switchblade-cpc_03.png" width="24%">
 <img src="screens/scrn_switchblade-cpc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=switchblade&v=cpc" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Switchblade</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** Amstrad CPC
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** 4-color mode
+### Розробка
+- **Рік випуску:** 1991
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/SwitchBlade.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/switchblade/#switchblade-amstrad-cpc)
 - [Інформація про оригінальну версію](https://www.cpc-power.com/index.php?page=detail&num=2162)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/SwitchBlade_CPC.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/switchblade_cpc.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/714) *(Telegram-канал Vibrant Waves)*
 
 

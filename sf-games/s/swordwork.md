@@ -22,13 +22,17 @@ title: "SwordWork"
 
 ## Примітка
 
-Homebrew multiplatform arcade game
+Homebrew
 
 ## Скріншоти
 <img src="screens/scrn_swordwork_01.png" width="24%">
 <img src="screens/scrn_swordwork_02.png" width="24%">
 <img src="screens/scrn_swordwork_03.png" width="24%">
 <img src="screens/scrn_swordwork_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sword-work" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">SwordWork</a>
 
 
 ## Опис
@@ -55,7 +59,9 @@ Homebrew multiplatform arcade game
 
 ## Посилання
 - [Домашня сторінка](http://inufuto.web.fc2.com/8bit/sword/#ep64)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sword-work/)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Sword_Work.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sword_work.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1166) *(Telegram-канал Vibrant Waves)*
 
 

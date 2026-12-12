@@ -21,16 +21,32 @@ title: "Submarine Commander"
 **ID:** submarine-commander-bas
 
 
+**Жанри:** Симулятор
+
+## Примітка
+
+Official release
+
 ## Скріншоти
 <img src="screens/scrn_submarine-commander-bas_01.png" width="24%">
 <img src="screens/scrn_submarine-commander-bas_02.png" width="24%">
 <img src="screens/scrn_submarine-commander-bas_03.png" width="24%">
 <img src="screens/scrn_submarine-commander-bas_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=submarine-commander" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Submarine Commander</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Програмні:** IS-Basic
+### Геймплей
+- **Керування:** Keyboard
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Text40 mode, Text80 mode, 4-color mode
 ### Розробка
 - **Рік випуску:** 1985
 - **Автор:** Erik D. Olsen, Gerald R. Morgan
@@ -38,7 +54,9 @@ title: "Submarine Commander"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Submarine_Commander.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/submarine-commander/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Submarine_Commander.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/submarine_commander.rar)
 
 
 ## Відео

@@ -18,20 +18,37 @@ title: "Side Arms"
 **ID:** side-arms-zx
 
 
+**Жанри:** Екшн, Шутем-ап
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_side-arms-zx_01.png" width="24%">
 <img src="screens/scrn_side-arms-zx_02.png" width="24%">
 <img src="screens/scrn_side-arms-zx_03.png" width="24%">
 <img src="screens/scrn_side-arms-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=side-arms" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Side Arms</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1988
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Side_Arms.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/side-arms/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9416/ZX-Spectrum/Side_Arms)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Sidearms.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sidearms.rar)
 
 

@@ -43,6 +43,7 @@ Unofficial conversion
 
 
 ## Посилання
+- [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Knight_Force.htm)
 - [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/knight-force/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2718/ZX-Spectrum/Knight_Force)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Knight_Force.rar)

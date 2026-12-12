@@ -30,6 +30,10 @@ title: "Squirm C16 Original"
 <img src="screens/scrn_squirmc16-c16_03.png" width="24%">
 <img src="screens/scrn_squirmc16-c16_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=squirm" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Squirm C16 Original</a>
+
 
 ## Опис
 
@@ -51,8 +55,10 @@ title: "Squirm C16 Original"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/squirm/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/commodore-rol/squirm-c16-original/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Squirm.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/squirm.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/730) *(Telegram-канал Vibrant Waves)*
 
 

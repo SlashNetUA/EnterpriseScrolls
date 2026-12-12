@@ -47,6 +47,7 @@ Unofficial conversion
 
 
 ## Посилання
+- [Опис на ep128.hu (угорською)](https://www.ep128.hu/Games/Lazer_Wheel.htm)
 - [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/lazer-wheel/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/2835/ZX-Spectrum/Lazer_Wheel)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Lazer_Wheel.rar)

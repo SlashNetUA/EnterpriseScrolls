@@ -18,17 +18,36 @@ title: "Snake 256byte"
 **ID:** snake256byte
 
 
+**Жанри:** Аркада, Змійко-подібна
+
+## Примітка
+
+Homebrew
+
 ## Скріншоти
 <img src="screens/scrn_snake256byte_01.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=snake-256byte" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Snake 256byte</a>
+
 
 ## Основна інформація
+- **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
 - **Апаратні:** EP64, EP128
+### Геймплей
+- **Додаткові теги:** Text40 mode
+### Розробка
+- **Рік випуску:** 2017
+- **Автор:** Noel Persa (Geco)
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/snake-256byte/)
+- [Тема на форумі enterpriseforever](https://enterpriseforever.com/enterprise-devcompo-2/snake-256byte-1489/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Snake_256byte.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/snake_256byte.rar)
 
 
 ## Відео

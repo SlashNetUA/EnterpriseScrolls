@@ -38,6 +38,7 @@
 - △ [Enduro](enduro-zx.md)
 - △ [Enigma Force](enigma-force-zx.md)
 - △ [Enterball](enterball.md)
+- 𝔹 [Enterpress Kaland](enterpress-kaland-bas.md)
 - 𝔹 [EnterSnake](entersnake-bas.md)
 - △ [Enter-Stack](enterstack.md)
 - △ [Equinox](equinox-zx.md)

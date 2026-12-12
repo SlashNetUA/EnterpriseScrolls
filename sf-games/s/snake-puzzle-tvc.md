@@ -30,6 +30,10 @@ title: "Snake Puzzle"
 <img src="screens/scrn_snake-puzzle-tvc_03.png" width="24%">
 <img src="screens/scrn_snake-puzzle-tvc_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=snake-puzzle" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Snake Puzzle</a>
+
 
 ## Опис
 
@@ -52,8 +56,10 @@ title: "Snake Puzzle"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](https://www.ep128.hu/Ep_Games/Leiras/Snake_Puzzle.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/snake-puzzle/)
 - [Тема на форумі enterpriseforever](https://enterpriseforever.com/tvc-rl/snake-puzzle/)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Snake_Puzzle.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/snake_puzzle.rar)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/1185) *(Telegram-канал Vibrant Waves)*
 
 

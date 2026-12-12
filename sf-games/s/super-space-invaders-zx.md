@@ -21,20 +21,37 @@ title: "Super Space Invaders"
 **ID:** super-space-invaders-zx
 
 
+**Жанри:** Аркада, Space Invaders-подібна
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_super-space-invaders-zx_01.png" width="24%">
 <img src="screens/scrn_super-space-invaders-zx_02.png" width="24%">
 <img src="screens/scrn_super-space-invaders-zx_03.png" width="24%">
 <img src="screens/scrn_super-space-invaders-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=super-space-invaders" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Super Space Invaders</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1991
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Super_Space_Invaders.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/super-space-invaders/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/5041/ZX-Spectrum/Super_Space_Invaders)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Super_Space_Invaders.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/super_space_invaders.rar)
 
 

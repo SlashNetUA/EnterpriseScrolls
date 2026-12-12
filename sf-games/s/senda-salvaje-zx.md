@@ -18,20 +18,38 @@ title: "Senda Salvaje"
 **ID:** senda-salvaje-zx
 
 
+**Жанри:** Екшн
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_senda-salvaje-zx_01.png" width="24%">
 <img src="screens/scrn_senda-salvaje-zx_02.png" width="24%">
 <img src="screens/scrn_senda-salvaje-zx_03.png" width="24%">
 <img src="screens/scrn_senda-salvaje-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=senda-salvaje&v=senda1-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Senda Salvaje (Part 1)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=senda-salvaje&v=senda2-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Senda Salvaje (Part 2)</a>
+
 
 ## Основна інформація
 - **Мови:** Іспанська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1990
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/senda-salvaje/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4395/ZX-Spectrum/Senda_Salvaje)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Senda_Salvaje.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/senda_salvaje.rar)
 
 

@@ -26,9 +26,14 @@ title: "Suspended"
 <img src="screens/scrn_suspended-zcode_02.png" width="24%">
 <img src="screens/scrn_suspended-zcode_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=suspended" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Suspended</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
+- **Оригінальна платформа:** Multiplatform
 ### Загальні системні вимоги
 - **Апаратні:** EXDOS
 - **Програмні:** IS-DOS
@@ -42,7 +47,9 @@ title: "Suspended"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/suspended/)
 - [Інформація про гру (SolutionArchive.com)](https://solutionarchive.com/game/id%2C529/Suspended.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Suspended.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/suspended.rar)
 
 

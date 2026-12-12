@@ -23,12 +23,19 @@ title: "Scooby-Doo and Scrappy-Doo"
 
 **Жанри:** Аркада, Платформер
 
+## Примітка
+
+Unofficial conversion
 
 ## Скріншоти
 <img src="screens/scrn_scooby-doo-and-scrappy-doo-zx_01.png" width="24%">
 <img src="screens/scrn_scooby-doo-and-scrappy-doo-zx_02.png" width="24%">
 <img src="screens/scrn_scooby-doo-and-scrappy-doo-zx_03.png" width="24%">
 <img src="screens/scrn_scooby-doo-and-scrappy-doo-zx_04.png" width="24%">
+
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=scooby-doo-and-scrappy-doo" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Scooby-Doo and Scrappy-Doo</a>
 
 
 ## Основна інформація
@@ -47,7 +54,9 @@ title: "Scooby-Doo and Scrappy-Doo"
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/Scooby_Scrappy_Doo.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/scooby-doo-and-scrappy-doo/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/4368/ZX-Spectrum/Scooby-Doo_and_Scrappy-Doo)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Scooby_Scrappy_Doo.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/scooby_scrappy_doo.rar)
 
 

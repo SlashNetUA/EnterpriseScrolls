@@ -20,6 +20,9 @@ title: "Space Pirate"
 
 **Жанри:** Текстова пригода
 
+## Примітка
+
+Homebrew
 
 ## Скріншоти
 <img src="screens/scrn_space-pirate-bas_01.png" width="24%">
@@ -27,24 +30,30 @@ title: "Space Pirate"
 <img src="screens/scrn_space-pirate-bas_03.png" width="24%">
 <img src="screens/scrn_space-pirate-bas_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=space-pirate" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Space Pirate</a>
+
 
 ## Основна інформація
 - **Мови:** Німецька
 - **Оригінальна платформа:** Enterprise
 ### Загальні системні вимоги
-- **Програмні:** IS-Basic
+- **Програмні:** IS-Basic, BRD
 ### Геймплей
 - **Керування:** Keyboard
 - **Кількість гравців:** 1 player
 - **Додаткові теги:** Text40 mode
 ### Розробка
 - **Рік випуску:** 1987
-- **Автор:** Stephan Ehrmann, Lorch
+- **Автор:** Stephan Ehrmann
 - **Компанія:** Enterprise Computers GmbH
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Ep_Games/Leiras/Space_Pirate.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/space-pirate/)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Space_Pirate.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/space_pirate.rar)
 
 

@@ -30,6 +30,10 @@ title: "Svellas"
 <img src="screens/scrn_svellas_03.png" width="24%">
 <img src="screens/scrn_svellas_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=svellas" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Svellas</a>
+
 
 ## Опис
 
@@ -54,7 +58,9 @@ title: "Svellas"
 
 ## Посилання
 - [Домашня сторінка](http://inufuto.web.fc2.com/8bit/svellas/#ep64)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/svellas/)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Svellas.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/svellas.rar)
 - [Завантажити](http://inufuto.web.fc2.com/8bit/ep64/svellas_rom.zip)
 - [Easy Load&Play](https://t.me/EP128k_Load_n_Play/947) *(Telegram-канал Vibrant Waves)*
 

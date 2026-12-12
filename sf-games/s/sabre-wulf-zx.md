@@ -18,20 +18,39 @@ title: "Sabre Wulf"
 **ID:** sabre-wulf-zx
 
 
+**Жанри:** Аркада, Пригодницька
+
+## Примітка
+
+Unofficial conversion
+
 ## Скріншоти
 <img src="screens/scrn_sabre-wulf-zx_01.png" width="24%">
 <img src="screens/scrn_sabre-wulf-zx_02.png" width="24%">
 <img src="screens/scrn_sabre-wulf-zx_03.png" width="24%">
 <img src="screens/scrn_sabre-wulf-zx_04.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=sabre-wulf&v=sabrew-trn" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sabre Wulf (TRN)</a>
+<a href="https://epemu.enterpriseforever.com/web/?start=sabre-wulf&v=sabrew-com" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Sabre Wulf</a>
+
 
 ## Основна інформація
+- **Мови:** Англійська
 - **Оригінальна платформа:** ZX Spectrum
+### Геймплей
+- **Кількість гравців:** 1 player, 2 players (alternate)
+- **Додаткові теги:** Attribute mode
+### Розробка
+- **Рік випуску:** 1984
 
 
 ## Посилання
 - [Опис на ep128.hu (угорською)](http://www.ep128.hu/Games/SabreWulf.htm)
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/sabre-wulf/)
 - [Інформація про оригінальну версію](https://spectrumcomputing.co.uk/entry/9408/ZX-Spectrum/Sabre_Wulf)
 - [Завантажити](https://www.ep128.hu/Ep_Games/Prg/Sabrewulf.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/sabrewulf.rar)
 
 

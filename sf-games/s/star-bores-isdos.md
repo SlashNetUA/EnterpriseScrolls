@@ -26,6 +26,10 @@ title: "Star-Bores"
 <img src="screens/scrn_star-bores-isdos_02.png" width="24%">
 <img src="screens/scrn_star-bores-isdos_03.png" width="24%">
 
+## Запустити у web-емуляторі
+
+<a href="https://epemu.enterpriseforever.com/web/?start=star-bores" target="_blank" rel="noopener" style="display:inline-block; padding:8px 16px; margin:4px 8px 4px 0; background-color:#2d6cdf; color:#ffffff; text-decoration:none; border-radius:6px; font-weight:bold;">Star-Bores</a>
+
 
 ## Основна інформація
 - **Мови:** Англійська
@@ -42,7 +46,9 @@ title: "Star-Bores"
 
 
 ## Посилання
+- [Опис на programs.enterpriseforever.com (угорською)](https://programs.enterpriseforever.com/en/star-bores/)
 - [Інформація про гру (SolutionArchive.com)](https://solutionarchive.com/game/id%2C4749/Star-Bores.html)
 - [Завантажити](http://www.ep128.hu/Ep_Games/Prg/Star-Bores.rar)
+- [Завантажити](https://programs.enterpriseforever.com/downloads/star-bores.rar)
 
 
